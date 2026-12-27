@@ -1,0 +1,208 @@
+{
+  "fecha_utc": "2026-12-14T22:34:06+00:00",
+  "libreria": "pdfplumber 0.11.11",
+  "python": "3.13.5",
+  "layout": true,
+  "tablas": true,
+  "quitar_firmas": true,
+  "documentos": [
+    {
+      "archivo": "unac_calendario_academico_2026.pdf",
+      "paginas": 3,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 4,
+      "filas_tabla": 61,
+      "tablas_continuadas": 1,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unac_manual_pagos_mn11.pdf",
+      "paginas": 10,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 11,
+      "filas_tabla": 20,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unac_manual_sga_estudiantes_mn02.pdf",
+      "paginas": 16,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 17,
+      "filas_tabla": 32,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unac_manual_tramites_sga_mn06.pdf",
+      "paginas": 12,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 13,
+      "filas_tabla": 24,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unac_reglamento_estudios.pdf",
+      "paginas": 54,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 54,
+      "filas_tabla": 119,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unac_reglamento_grados_titulos.pdf",
+      "paginas": 42,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 41,
+      "filas_tabla": 87,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_calendario_fc_2026_1.pdf",
+      "paginas": 4,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 5,
+      "filas_tabla": 47,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_calendario_general_2026.pdf",
+      "paginas": 6,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 4,
+      "filas_tabla": 62,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_cronograma_matricula_faua_2026_2.pdf",
+      "paginas": 1,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 1,
+      "filas_tabla": 15,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_directiva_di001_documentos_normativos.pdf",
+      "paginas": 38,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 15,
+      "filas_tabla": 109,
+      "tablas_continuadas": 1,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 6,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_estatuto_2026.pdf",
+      "paginas": 78,
+      "paginas_sin_texto": 2,
+      "tablas_leidas": 1,
+      "filas_tabla": 4,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_manual_usuario_sgc_mu001.pdf",
+      "paginas": 19,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 1,
+      "filas_tabla": 1,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "uni_reglamento_matricula_antegrado.pdf",
+      "paginas": 31,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 0,
+      "filas_tabla": 0,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 3,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unmsm_cronograma_fcf_2026_2.pdf",
+      "paginas": 3,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 3,
+      "filas_tabla": 20,
+      "tablas_continuadas": 1,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unmsm_cronograma_pregrado_2026.pdf",
+      "paginas": 4,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 2,
+      "filas_tabla": 62,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 560,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unmsm_magprof_fdcp.pdf",
+      "paginas": 69,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 114,
+      "filas_tabla": 470,
+      "tablas_continuadas": 2,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 0,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unmsm_reglamento_matricula_2026.pdf",
+      "paginas": 20,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 0,
+      "filas_tabla": 0,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 5060,
+      "errores_tablas": []
+    },
+    {
+      "archivo": "unmsm_reglamento_tutoria.pdf",
+      "paginas": 9,
+      "paginas_sin_texto": 0,
+      "tablas_leidas": 0,
+      "filas_tabla": 0,
+      "tablas_continuadas": 0,
+      "paginas_sin_tablas_por_error": 0,
+      "caracteres_de_firma_omitidos": 416,
+      "errores_tablas": []
+    }
+  ]
+}

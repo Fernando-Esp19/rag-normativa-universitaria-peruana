@@ -1,0 +1,21 @@
+CORPUS CONGELADO - VERSIÓN 2
+Fecha: 14/12/2026
+Documentos: 18 (6 articulados, 6 procedimentales, 6 tabulares)
+  UNMSM 5 (2 A, 1 P, 2 T) | UNI 7 (2 A, 2 P, 3 T) | UNAC 6 (2 A, 3 P, 1 T)
+Tokens: 180 018 (tiktoken 0.14.0, o200k_base). Mediana por documento: 3 476.
+Origen: copia de corpus_clean generada por procesar_corpus.bat
+        (extraer_pdf.py --layout --tablas --quitar-firmas;
+         corregir_tablas_por_columnas.py [cronograma FCF, cronograma FAUA, calendario general UNI];
+         limpieza_corpus.py --recortar-preliminares)
+
+Cambios respecto de la v1 (07/12/2026):
+ - Excluidos: TUPA UNAC 2025 (35,2 % de los tokens de la v1) y TUPA UNI (26,3 %).
+   Criterio (cambiado el 14/12/2026): se excluye todo documento que por sí solo supere
+   el 25 % de los tokens del corpus. Criterio fijado después de observar la distribución.
+   En la v2 ningún documento lo supera (el mayor, Estatuto UNI: 23,7 %).
+ - Incluidos: Calendario de Actividades Académicas UNI 2026 (RR 3678-2025-UNI) y
+   Cronograma de matrícula 2026-2 FAUA-UNI (compensa el tabular UNAC).
+ - Los otros 16 textos son idénticos a la v1 (mismo SHA-256).
+
+Esta carpeta NO se modifica. Las anotaciones del banco de preguntas se hacen sobre estos textos.
+Comprobar integridad: limpieza_corpus.py --salida corpus_congelado_v2_2026-12-14 --verificar

@@ -1,0 +1,19 @@
+documento,tokens_total,tokens_clasificados,pct_sin_clasificar,pct_articulado,pct_tabular,pct_procedimental,tipo_regla,tipo_actual,coincide,conteo
+unac_calendario_academico_2026.txt,2748,2662,3.1,11.3,88.7,0.0,tabular,tabular,sí,tiktoken o200k_base
+unac_manual_pagos_mn11.txt,2238,1286,42.5,0.0,4.4,95.6,procedimental,procedimental,sí,tiktoken o200k_base
+unac_manual_sga_estudiantes_mn02.txt,3816,2743,28.1,0.0,4.0,96.0,procedimental,procedimental,sí,tiktoken o200k_base
+unac_manual_tramites_sga_mn06.txt,2490,1327,46.7,0.0,4.3,95.7,procedimental,procedimental,sí,tiktoken o200k_base
+unac_reglamento_estudios.txt,20387,19574,4.0,100.0,0.0,0.0,articulado,articulado,sí,tiktoken o200k_base
+unac_reglamento_grados_titulos.txt,17058,14422,15.5,93.9,5.9,0.2,articulado,articulado,sí,tiktoken o200k_base
+uni_calendario_fc_2026_1.txt,1460,1340,8.2,0.0,100.0,0.0,tabular,tabular,sí,tiktoken o200k_base
+uni_calendario_general_2026.txt,4198,3978,5.2,0.0,100.0,0.0,tabular,tabular,sí,tiktoken o200k_base
+uni_cronograma_matricula_faua_2026_2.txt,1179,1062,9.9,0.0,100.0,0.0,tabular,tabular,sí,tiktoken o200k_base
+uni_directiva_di001_documentos_normativos.txt,16860,11382,32.5,0.0,24.7,75.3,procedimental,procedimental,sí,tiktoken o200k_base
+uni_estatuto_2026.txt,42575,28696,32.6,70.4,0.2,29.4,articulado,articulado,sí,tiktoken o200k_base
+uni_manual_usuario_sgc_mu001.txt,3136,1231,60.7,0.0,5.3,94.7,procedimental,procedimental,sí,tiktoken o200k_base
+uni_reglamento_matricula_antegrado.txt,17451,14583,16.4,96.3,0.0,3.7,articulado,articulado,sí,tiktoken o200k_base
+unmsm_cronograma_fcf_2026_2.txt,2788,2760,1.0,0.0,100.0,0.0,tabular,tabular,sí,tiktoken o200k_base
+unmsm_cronograma_pregrado_2026.txt,2881,2416,16.1,0.0,100.0,0.0,tabular,tabular,sí,tiktoken o200k_base
+unmsm_magprof_fdcp.txt,27615,8621,68.8,0.0,37.8,62.2,procedimental,procedimental,sí,tiktoken o200k_base
+unmsm_reglamento_matricula_2026.txt,8663,7831,9.6,95.2,0.0,4.8,articulado,articulado,sí,tiktoken o200k_base
+unmsm_reglamento_tutoria.txt,2477,2230,10.0,100.0,0.0,0.0,articulado,articulado,sí,tiktoken o200k_base

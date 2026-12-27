@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-12-14T22:34:11+00:00",
+  "script": "limpieza_corpus.py",
+  "sha256_script": "7e421c18ecf53b9a32ab7e566a7118101b1e888ae6e615df432b69beddf51a16",
+  "python": "3.13.5",
+  "conteo_tokens": "tiktoken 0.14.0, o200k_base",
+  "parametros": {
+    "entrada": "corpus_raw",
+    "codificacion_tokens": "o200k_base",
+    "umbral_repeticion": 0.5,
+    "recortar_preliminares": true,
+    "lineas_borde": 5,
+    "min_filas_tabla": 3,
+    "normalizacion_unicode": "NFC"
+  },
+  "documentos": 18,
+  "caracteres_totales": 787748,
+  "tokens_totales": 180018
+}

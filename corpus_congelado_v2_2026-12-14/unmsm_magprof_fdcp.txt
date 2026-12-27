@@ -1,0 +1,957 @@
+MANUAL DE GESTIÓN POR PROCESOS
+FDCP
+
+MANUAL DE GESTIÓN POR
+
+PROCESOS: Formato: Digital; FDCP: La ubicación del presente se encuentra en el portal de transparencia de la UNMSM.
+PROCESOS: Mayo; FDCP: 2025.
+
+Toro Llanos, Víctor Enrique Decano de la Facultad de Derecho y Ciencia Política William Gaudencio Mallqui Quijano Gonzales Espinoza, Chedorloamer Vicedecano Académico Rubén Vicedecano de Investigación y Gonzales Espinoza, Chedorloamer Rubén Posgrado Director de la Escuela Profesional de Derecho Huamán Gil, Edward José Jefe de Planificación, Presupuesto y Jaime Víctor Zelada Bartra Racionalización(e) Director de la Escuela Profesional de Ciencia Política Otárola Duda, Leila Verónica Jefe de la Unidad de Economía Gonzales Espinoza, Chedorloamer Rubén Fernández Romero, Leonell Franz Vicedecano de Investigación y Jefe de la Unidad de Estadística e Posgrado Informática Francisco José Miro Quesada Rada César Alberto Huamán Rubio Director de la Unidad de Posgrado Jefe de la Unidad de Servicios Generales, Operaciones y Cueto Chuman, Pedro Gustavo Alberto Mantenimiento Responsabilidad Social y Extensión Universitaria Espinoza Núñez, Horacio Jefe de la Unidad de Personal Ortiz Sotelo, Jorge Alfredo Rafael Directora del Departamento Académico Ciencias Quispe Quispe, Juan Filberto Jurídicas y Políticas Jefa de la Unidad de Trámite Documentario y Archivo William Gaudencio Mallqui Quijano Directora del Departamento Académico Pulcha Velazco, Peregrina Celestina Derecho Público Jefe de la Unidad de Matrícula, Registros Académicos, Grados y Títulos Cornejo Guerrero, Carlos Alejandro Directora del Departamento Académico Pittman Mezarina, Maite Lorena Derecho Privado Jefa de la Unidad de Bienestar Martínez Flores, Héctor Elvis Matías Rivera, Aracelli Elena Coordinador de Estudios Generales Jefa de la Unidad de Tutoría, Asesoría y Orientación al Estudiante Cueto Chuman, Pedro Gustavo Alberto Jefe de la Oficina de Calidad Académica y Astocaza Astocaza, Carlos Eduardo Acreditación Jefe de la Unidad de Biblioteca y Publicaciones
+
+INTRODUCCIÓN
+
+La Facultad de Derecho y Ciencia Política de la Universidad Nacional Mayor de San Marcos forma destacados profesionales en las carreras de Derecho y Ciencia Política. Asimismo, cuenta con la Unidad de Posgrado que ofrece las especializaciones en Ciencias Penales, Derecho Civil y Comercial, Derecho del Trabajo y de la Seguridad Social, Derecho Constitucional y Derechos Humanos, Derecho Procesal, Derecho de la Empresa y Doctorado en Derecho y Ciencia Política; las autoridades que la dirigen son responsables de velar por la calidad académica, salvaguardando que los procesos administrativos se gestionen de manera eficaz y adecuada, conforme a los preceptos de la Ley Universitaria y las políticas públicas, de acuerdo con la normativa legal vigente.
+
+La gestión pública orientada a resultados se convierte en un elemento crucial, como lo subraya la Ley Marco de Modernización de la Gestión del Estado. La Gestión por Procesos, como componente del Sistema Administrativo de Modernización de la Gestión Pública, tiene el propósito de impulsar la mejora constante de las actividades de una entidad de manera integral y transversal a través de sus distintas unidades organizativas, adaptado a las necesidades de los usuarios, optimizando el flujo de trabajo para contribuir al logro de sus objetivos y generar valor público.
+
+La Gestión por Procesos tiene como fin de alcanzar los objetivos de la Facultad y, en consecuencia, generar un impacto positivo en el bienestar de los estudiantes, docentes, personal no docente y la sociedad en su conjunto. En él se plasma la voluntad de la Facultad de avanzar hacia una gestión más eficaz y alineada con los estándares de calidad y excelencia propugnados por la Política Nacional de Modernización de la Gestión Pública, en favor de un servicio educativo de calidad para la sociedad.
+
+El Plan Estratégico de la Facultad de Derecho y Ciencia Política, aprobado con Resolución Rectoral Nº RR-15518-2020-R-R/UNMSM, contempla cuatro (04) objetivos estratégicos. Entre ellos, el cuarto objetivo: "Modernizar la Gestión Institucional", cuyo logro debe impulsar la modernización de la gestión de la FDCP, en sintonía con la Política Nacional de Modernización de la Gestión Pública.
+
+El equipo técnico, conformado por los integrantes de la Comisión de Gestión por Procesos de la Facultad, ha iniciado el proceso de implementación de la gestión por procesos en la Facultad, siguiendo la Directiva para la Elaboración de los Manuales de Gestión por procesos de las Facultades y el Manual de Gestión por Procesos de la Universidad Nacional Mayor de San Marcos. En ese contexto, el Manual de Gestión por Procesos de la Facultad (MAGPROF) constituye un documento de gestión que regula la identificación, caracterización y documentación de los procesos de la Facultad que se realizan como práctica regular, en la gestión administrativo y académico, y que requieren ser documentados y formalizados.
+
+La fase 1 de la Gestión por Procesos comprende la “Determinación de los procesos”; la fase 2: “Seguimiento, medición y análisis de procesos”; y la fase 3:
+
+“Mejora de procesos”. Estas fases tienen como objetivo impulsar y articular la actualización permanente de la Gestión por Procesos con un enfoque de mejora continua.
+
+En este contexto, se ha elaborado el MAGPROF de la FDCP, el cual ha sido trabajado en diversas sesiones de reuniones con la Comisión de Gestión de Procesos, presidido por el Decano, en colaboración de las diversas unidades de organización que participan en este proceso.
+
+ÍNDICE
+
+I. OBJETIVO ................................................................................................ 6
+II. FINALIDAD ............................................................................................... 6
+
+III. ALCANCE ................................................................................................. 6
+IV. BASE NORMATIVA .................................................................................. 6
+
+V. MARCO ESTRATÉGICO DE LA FACULTAD ........................................... 7
+5.1. Política .................................................................................................... 7
+5.2. Misión ..................................................................................................... 8
+5.3. Visión ...................................................................................................... 8
+
+5.4. Valores .................................................................................................... 8
+5.5. Principios ................................................................................................ 9
+5.6. Objetivos estratégicos ............................................................................. 9
+
+5.7. Acciones estratégicas .............................................................................. 9
+5.8. Matriz de interrelación de procesos misionales con los objetivos estratégicos de la facultad ........................................................................... 11
+VI. GLOSARIO DE TÉRMINOS Y SIGLAS ................................................... 12
+
+VII. RESPONSABLES DE LA IMPLEMENTACIÓN DE LA GESTIÓN POR
+PROCESOS EN LA FACULTAD ............................................................. 19
+VIII. ROLES DEL EQUIPO DE GESTIÓN POR PROCESOS ......................... 19
+
+IX. DETERMINACIÓN DE PROCESOS, PRIMERA FASE DE LA
+IMPLEMENTACIÓN DE LA GESTIÓN POR PROCESOS ...................... 20
+9.1. Identificación de productos ................................................................... 21
+9.2. Identificación de los procesos ............................................................... 26 9.3 Caracterización de los procesos ........................................................... 28 9.4 Determinación de la secuencia e interrelación de los procesos ............. 52 9.5 Aprobación y difusión de los documentos generados ............................ 54
+
+X. MAPA DE PROCESOS DE LA FACULTAD ............................................ 63
+10.1 Despliegue de los procesos ................................................................... 63 10.2 Codificación de los procesos ................................................................. 65 10.3 Inventario de procesos ........................................................................... 65
+
+XI. APROBACIÓN Y ACTUALIZACIÓN DE LOS DOCUMENTOS
+GENERADOS ......................................................................................... 67
+XII. VIGENCIA............................................................................................... 67
+
+XIII. ANEXOS ................................................................................................. 67
+
+I. OBJETIVO
+
+Establecer el marco normativo y metodológico para la aplicación de la Gestión por Procesos en la facultad.
+
+Proporcionar soporte técnico para facilitar a las distintas unidades de organización de la facultad la identificación, documentación e implementación de procesos.
+
+II. FINALIDAD
+
+Determinar los procesos estratégicos, misionales y de soporte de la Facultad, que faciliten a las unidades de organización la ruta de trabajo, conociendo las actividades, procesos, la documentación utilizada y los registros generados.
+
+III. ALCANCE
+
+Lo establecido en el presente documento de gestión comprende a las unidades de organización de la Facultad.
+
+IV. BASE NORMATIVA
+
+✓ Ley N° 30220, Ley Universitaria ✓ Ley N° 31520, Ley que reestablece la autonomía y la institucionalidad de las universidades peruanas ✓ Ley N° 27658 modificada con Decreto Legislativo N° 1446, Ley Marco de Modernización de la Gestión del Estado ✓ Decreto Supremo N° 030-2002-PCM, que aprueba el Reglamento de la Ley Marco de Modernización de la Gestión del Estado ✓ Decreto Supremo N° 103-2022-PCM, que aprueba la Política Nacional de Modernización de la Gestión Pública al 2023 ✓ Decreto Supremo N° 123-2018-PCM, que aprueba el Reglamento del Sistema Administrativo de Modernización de la Gestión Pública ✓ Decreto Supremo N° 007-2011-PCM que aprueba la Metodología de Simplificación Administrativa y establece disposiciones para su implementación, para la mejora de procedimientos administrativos y servicios prestados en exclusividad ✓ Resolución de Contraloría N° 004-2017-CG, que aprueba la Guía para la Implementación y Fortalecimiento del Sistema de Control Interno en las Entidades del Estado ✓ Resolución de Secretaría de Gestión Pública N° 006-2018-PCM/SGP, que aprueba la Norma Técnica N° 001-2018-PCM/SGP “Implementación de la Gestión por Procesos en las Entidades de la Administración Pública” ✓ Resolución de Secretaría de Gestión Pública N° 006-2019-PCM/SGP, que aprueba la Norma Técnica N° 001-2019-PCM-SGP “Gestión de la Calidad de Servicios en el Sector Público” ✓ Resolución Rectoral N° 15518-2020-R/UNMSM, que aprueba el Plan Estratégico de la Facultad de Derecho y Ciencia Política ✓ Estatuto de la Universidad Nacional Mayor de San Marcos ✓ Resolución Rectoral N° 013692-2023-R/UNMSM, que aprueba el Manual de Gestión por Procesos de la Universidad Nacional Mayor de San Marcos.
+✓ Resolución Rectoral N° 004806-2024-R/UNMSM, que aprueba la Directiva para la elaboración de los Manuales de Gestión por Procesos de las Facultades ✓ Resolución Decanal N.° 000872-2024-D-FDCP/UNMSM, que aprueba la conformación de la Comisión por Procesos de la Facultad de Derecho y Ciencia Política
+
+V. MARCO ESTRATÉGICO DE LA FACULTAD
+
+El Plan Estratégico de la Facultad de Derecho y Ciencia Política 2019 - 2023, es el documento que contiene la declaración de la política, misión, visión, valores, principios, objetivos estratégicos y acciones estratégicas.
+
+5.1. Política 5.1.1 Política de excelencia académica La UNMSM busca la excelencia académica, entendiéndose como la confluencia de una plana docente con altas calificaciones y procesos rigurosos de selección, formación y evaluación de estudiantes, los que coadyuvan en un proceso educativo que conduce a una universidad de investigación, que garantiza los mejores profesionales, investigadores y seres humanos con ética y valores en el marco de la responsabilidad social institucional.
+
+5.1.2 Política de gestión del conocimiento La UNMSM se adscribe a la iniciativa del acceso abierto. Propicia e incentiva la investigación, así como también su difusión y la preservación del conocimiento generado. Promueve el más amplio acceso de toda la comunidad universitaria al conocimiento universal; el uso e incorporación del mismo en sus procesos educativos y de investigación y la transferencia de sus resultados académicos hacia la sociedad, sin ninguna restricción; sustentada en personas altamente calificadas, articulada a nivel nacional e internacional con universidades e instituciones líderes para la creación del conocimiento; del mismo modo con infraestructura física y tecnológica adecuada para tales roles.
+
+5.1.3 Política de relacionamiento con la sociedad La UNMSM forma parte de la sociedad y se debe a ella, por consiguiente, identifica, prioriza, investiga y propone soluciones a los problemas que afectan al colectivo nacional e internacional, orientándose a una cultura de respeto a los derechos humanos y la generación de un desarrollo sostenible, justo y equitativo para todos.
+
+5.1.4 Política de gestión organizacional La UNMSM se rige por una gestión transparente, responsable y respetuosa de las normas del buen uso de los recursos del Estado, propiciando que sus procesos se desarrollen de forma ágil y oportuna para cubrir las necesidades de las áreas académicas institucionales. Para ello se adhiere a las iniciativas de gobierno electrónico, utilizando las modernas tecnologías informáticas en una orientación hacia la calidad y eficiencia del servicio hacia los usuarios.
+
+5.2. Misión “Formar profesionales e investigadores, líderes del más alto nivel académico con valores, principios y responsabilidad social en las áreas del Derecho y Ciencia Política, en el marco de la convivencia, la seguridad y garantía del desarrollo social para lograr una realización humana integral”.
+
+5.3. Visión “La Facultad de Derecho y Ciencia Política, postula a ser una institución de primer nivel académico, moderna, eficiente y comprometida con la solución de Los grandes problemas sociales, con el irrenunciable ideal para contribuir con el noble propósito de alcanzar el bien supremo de la justicia”.
+
+5.4. Valores Los valores de la Facultad corresponden a características que poseen los miembros de la comunidad universitaria, que les permiten desenvolverse y desarrollarse en un entorno que agrupa aspectos éticos y capacidades que guían su comportamiento para el logro de sus objetivos. Estos valores son:
+
+a) Solidaridad: Hacer el bien común, apoyando a las personas en situación desafortunada.
+
+b) Responsabilidad: Cualidad y valor del ser humano que le permite comprometerse y actuar de forma correcta cumpliendo sus obligaciones.
+c) Integridad: Unidad permanente de los miembros de la institución, de pensar y actuar en concordancia con los valores institucionales.
+d) Dignidad: Respeto a nuestros semejantes por sobre cualquier condición.
+
+e) Tolerancia: Respeto a las personas, a sus creencias, costumbres, etnias y culturas.
+f) Libertad: Expresar opiniones e ideas, con el respeto hacia los demás.
+
+5.5. Principios a) Excelencia: Compromiso de hacer bien las cosas logrando cada vez mejores niveles en la práctica.
+b) Transparencia: Ser claro, evidente, no expresarse con ambigüedad.
+
+c) Democracia y Participación: Convivencia social con libre participación, justicia, igualdad y equidad.
+
+5.6. Objetivos estratégicos OE.01. Mejorar la formación académica con calidad para los estudiantes.
+
+OE.02. Mejorar las actividades de investigación e innovación en la comunidad académica.
+
+OE.03. Ampliar la extensión y proyección social universitaria para la sociedad.
+
+OE.04. Modernizar la Gestión Institucional.
+
+5.7. Acciones estratégicas OE.01. Mejorar la formación académica con calidad para los estudiantes.
+
+1.1. Servicio de enseñanza aprendizaje basado en competencias para los estudiantes
+1.2. Currículos actualizados a la enseñanza en competencias para los estudiantes
+1.3. Servicios de apoyo educacional y complementario de calidad para los estudiantes
+1.4. Formación académica y profesional de calidad con acreditación nacional e internacional para las carreras profesionales y programas de posgrado
+1.5. Servicio de calidad educativa mediante planes de mejora integrados en beneficio de los estudiantes de pre y pos grado
+1.6. Programa de movilidad desarrollados para docentes y estudiantes OE.02. Mejorar las actividades de investigación e innovación en la comunidad académica.
+2.1. Programa de fortalecimiento de capacidades de investigación e innovación para docentes
+2.2. Programa de investigación formativa pertinente para los estudiantes.
+
+2.3. Líneas de investigación e innovación y sostenibilidad ambiental vinculadas a la sociedad.
+2.4. Producción del conocimiento en forma oportuna para la sociedad.
+
+OE.03. Ampliar la extensión y proyección social universitaria para la sociedad.
+3.1. Servicio universitario sostenible integrado para la comunidad.
+3.2. Programas de Extensión con calidad implementados para la comunidad.
+3.3. Gestión de la responsabilidad y sostenibilidad ambiental universitaria integrada a la comunidad
+3.4. Programa “Universidad saludable” implementado en la comunidad universitaria.
+
+OE.04. Modernizar la Gestión Institucional.
+4.1 Procedimientos administrativos y académicos adecuados para la Facultad.
+4.2 Centros productores de bienes y servicios competitivos y vinculados a la comunidad nacional e internacional.
+4.3 Infraestructura y equipamiento de calidad en beneficio de la Facultad
+
+MANUAL DE GESTIÓN POR PROCESOS: FDCP; Código: MAGPROF-01 Versión: 01: Página: 11 de 69.
+
+5.8. Matriz de interrelación de procesos misionales con los objetivos estratégicos de la facultad
+
+OE1 Nombre del: formación; OE2 investigación e innovación: para la producción del; OE3.: Extensión y; OE4.: Modernizar la.
+OE1 Nombre del: Código proceso Objetivo por proceso.
+OE1 Nombre del: académica con Nivel 0; OE2 investigación e innovación: conocimiento científico,; OE3.: proyección social; OE4.: Gestión.
+OE1 Nombre del: calidad para los; OE2 investigación e innovación: tecnológico y humanístico en la comunidad académica.; OE3.: universitaria para la; OE4.: Institucional.
+OE1 Nombre del: Garantizar una formación académica integral de calidad, desde el diseño de los programas curriculares acorde a la necesidad de la demanda actual, la gestión y desarrollo docente; desarrollando el proceso de enseñanza y aprendizaje con la aplicación de métodos y técnicas, seguimiento al desempeño estudiantil y seguimiento al egresado que permitan el logro de competencias y la obtención de grados y títulos. √ FORMACIÓN ACADÉMICA INTEGRAL; OE2 investigación e innovación: √; OE3.: √; OE4.: √.
+OE1 Nombre del: Coordinar y organizar actividades que promueven la investigación y la publicación de los trabajos de investigación; así como también, el seguimiento de los resultados de investigación y publicaciones en la Facultad. √ GESTIÓN DE PM02-F02 INVESTIGACIÓN; OE2 investigación e innovación: √; OE4.: √.
+OE1 Nombre del: Promover la participación de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión creando espacios de interacción académica, científica y/o social entre la universidad, la comunidad, el Estado y/o la empresa. VINCULACIÓN; OE2 investigación e innovación: √; OE3.: √; OE4.: √.
+OE1 Nombre del: PM03-F02 CON LA SOCIEDAD.
+
+Formato: Digital La ubicación del presente se encuentra en el portal de transparencia de la UNMSM Documento de Gestión
+
+VI. GLOSARIO DE TÉRMINOS Y SIGLAS
+
+1. Glosario de términos Actividades: Es el conjunto de tareas permanentes, continuas, interrelacionadas y secuenciales que consumen los insumos necesarios (recursos humanos, tecnológicos y financieros) para la generación de los productos.
+
+Base normativa: Disposiciones legales y técnicas aprobadas que regulan procedimientos en un ámbito determinado.
+
+Calidad: Cultura transformadora que impulsa a la administración pública a su mejora permanente para satisfacer cabalmente las necesidades y expectativas de la ciudadanía, con justicia, equidad, objetividad y eficiencia en el uso de los recursos públicos.
+
+Caracterización de los procesos: Es el tercer paso de la Fase 1 “Determinación de procesos”, consiste en la identificación de los siguientes elementos que forman parte de los procesos: objetivo del proceso, responsable del proceso, elementos de entrada, actividades, producto, persona que recibe el producto, recursos, controles e indicador de desempeño, etc.
+
+Competencia: Es la capacidad para un desempeño idóneo personal y profesional en contextos complejos, cambiantes y auténticos, lo que incluye el saber conocer (datos, conceptos, conocimientos), el saber hacer (habilidades, destrezas, métodos de actuación), el saber ser (actitudes y valores que guían el comportamiento) y el saber estar (relaciones, comunicación interpersonal y trabajo cooperativo), para identificar y resolver problemas de manera creativa y eficaz.
+
+Convenio específico: Es un acuerdo o contrato de cooperación entre la Facultad con una institución. Se tiene convenios de movilidad académica, intercambio académico, memorándum de entendimiento, alianzas, etc.
+
+Convenio específico:
+
+Dependencias de la UNMSM: DGA, Rectorado, OGPL, DGRS, OCCAA, OGCRI, Abastecimiento, etc.
+Despliegue de los procesos: Es la desagregación de los macroprocesos en procesos más detallados, correspondiendo el procedimiento al último nivel de desagregación.
+
+Difusión universitaria: Toda actividad de divulgación social de las actividades y resultados logrados por la universidad en el ejercicio de sus funciones.
+Documentos de aseguramiento de calidad: Esta conformados por los documentos Plan de aseguramiento de la calidad e Informes de ejecución de Plan de aseguramiento de Calidad.
+
+Documentos de cultura de calidad: Esta conformados por los documentos de Plan de actividades de cultura de la calidad e Informe de ejecución del Plan de actividades de cultura de la calidad.
+
+Documentos de mejora continua: Esta conformados por los documentos Reporte de seguimiento de acciones correctivas y Planes de mejora.
+
+Documentos de planeamiento: Está conformado por los documentos como Plan Estratégico, Plan Operativo, Plan Operativo Multianual, etc.
+Egresado: Son egresados de la FDCP las personas que han culminado y aprobado el plan de estudios establecido en su carrera profesional.
+
+Eficiencia: Optimización de los resultados alcanzados por la administración pública con relación a los recursos disponibles e invertidos en su consecución.
+
+Elementos de entrada: Necesidades y expectativas de las personas, las cuales ingresan al proceso para ser transformados en los productos. Los elementos de entrada pueden ser tangibles (expedientes, formularios, solicitudes, escritos, reclamos, denuncias) o intangibles (información) Estudiante: Persona que cursa estudios en un centro de enseñanza.
+Extensión universitaria: Toda capacitación que se realice para que las personas puedan resolver problemas personales, familiares, sociales, laborales, productivos y similares.
+
+Extensión cultural: Toda actividad de divulgación de la cultura, el arte, el folklore y el patrimonio cultural y artístico de la universidad dirigida a la comunidad en general y/o a la comunidad universitaria.
+
+Ficha técnica del proceso: Formato que permite documentar los procesos de cualquier nivel y permite la identificación y definición del nombre, tipo, responsable, objetivo e indicador de proceso en el nivel 0, etc.
+
+Formación académica integral: Es un proceso sistémico holístico cuyo objetivo es lograr el desarrollo de competencias mediante la implementación de los siguientes procesos: Gestión curricular, Gestión y desarrollo docente, Enseñanza y aprendizaje, Seguimiento al desempeño del estudiante, Seguimiento de egresados y graduados, Gestión de grados y títulos profesionales.
+
+Formato: Plantilla que ser impreso o digital con características especiales de presentación previamente establecidos, elaborada para recopilar, registrar datos o anotar los resultados de actividades realizas.
+
+Gestión por procesos: Forma de planificar, organizar, dirigir y controlar las actividades de trabajo de manera transversal y secuencial a las diferentes unidades de organización.
+
+Graduado: Son graduados de la FDCP quienes han culminado el plan de estudios y han recibido el grado correspondiente, luego de cumplir los requisitos académicos. Forman parte de la comunidad universitaria.
+
+Grupos de interés: Hace referencia a instituciones o individuos que tienen un interés directo o indirecto en la institución y desean influir en sus decisiones o ser informados sobre sus actividades. Conocido también como “partes interesadas”.
+
+Se clasifican en dos (02) grupos:
+
+a) Externos: Empleadores, gobiernos regionales, gobiernos locales, asociaciones profesionales y representantes de la sociedad civil, que reciben los beneficios indirectos del servicio educativo y, por lo tanto, plantean requisitos de calidad.
+
+b) Internos: Miembros de la comunidad universitaria que demandan requisitos de calidad.
+
+Indicador de desempeño del proceso: Medida cuantitativa o cualitativa observable del proceso, que permite describir características, comportamientos o fenómenos, a través de su comparación con periodos anteriores, con metas o compromisos. Se asocia con el objetivo del proceso y sirve para la determinación de las metas.
+
+Ingresantes: Personas que se han inscrito al proceso de admisión e ingresa a un programa de la FDCP.
+
+Logro de competencias: Es lo que el estudiante logrará al término de un proceso de aprendizaje-enseñanza mediante una serie de cursos; para lo cual el docente debe conocer a qué competencias tributa su curso, y deberá medir su logro, a partir de la evaluación de aprendizaje.
+
+Macroprocesos: Conjunto de procesos interrelacionados y con un objeto general común. En la FDCP son los procesos identificados a nivel 0.
+
+Manual de Gestión por Procesos: Es un documento de gestión, que regula la identificación, caracterización y documentación de los procesos de la
+
+FDCP.
+
+Mapa de procesos: Es la representación gráfica de la secuencia e interrelación de los diferentes procesos nivel 0 que tiene la entidad, clasificados en procesos estratégicos, operativos o misionales y de soporte.
+
+Mejora continua: Actividad recurrente para aumentar la capacidad para cumplir requisitos y aumentar la satisfacción de los clientes y de otros grupos de interés.
+
+Metas: Es el resultado deseado para el indicador de desempeño del proceso.
+
+Misión: Es la razón de ser de la Entidad en el marco de las competencias y funciones establecidas en su ley de creación. La Misión se encuentra aprobada en el Plan Estratégico de la FDCP.
+
+Objetivos educacionales: Son declaraciones generales en el programa curricular, amplias e integradoras que describen los grandes resultados que se espera que los graduados logren en determinada carrera luego de un tiempo de egreso.
+
+Objetivo del proceso: Es el fin último que se pretende alcanzar con la ejecución de un Proceso.
+
+Objetivos estratégicos: Son las metas que se propone alcanzar una institución a largo plazo, resultado de seguir una determinada estrategia acorde con su situación presente, su misión y su visión.
+
+Persona que recibe el producto: Término genérico para describir al receptor final del producto, pudiendo ser una persona, un grupo de personas, una organización, otro proceso, entre otros; y, pudiendo recibir de manera general la denominación de usuarios, beneficiarios, administrados, clientes u otras.
+Plan de actividades de cultura de la calidad: Conjunto de actividades de planificadas como capacitaciones, charlas o talleres relacionadas a calidad.
+
+Plan de aseguramiento de la calidad: Conjunto de actividades de planificadas que tiene por objetivo verificar el desempeño de los procesos como monitoreo y seguimiento del SGCOE, revisión por la dirección, auditorías internas, auditorías externas y autoevaluación.
+
+Proceso: Conjunto de actividades mutuamente relacionadas y que interactúan, las cuales transforman elementos de entrada en productos o servicios, luego de la asignación de recursos.
+Tipos de procesos: Se clasifican en:
+
+1. Procesos estratégicos (PE): Son los que definen las políticas, el planeamiento institucional, las estrategias, los objetivos y metas de la entidad, que aseguran la provisión de los recursos necesarios para su cumplimiento y que incluyen procesos destinados al seguimiento, evaluación y mejora de la entidad.
+
+2. Procesos operativos o misionales (PM): Son los que se encargan de elaborar los productos (bienes y servicios) previstos por la entidad, por lo que tienen una relación directa con las personas que los reciben. Tales como: Formación académica integral, Gestión de investigación, Responsabilidad Social Universitaria.
+
+3. Procesos de soporte o de apoyo (PS): Son los que proporcionan los recursos para elaborar los productos previstos por la entidad.
+
+Proceso Nivel 0: PE, PM, PS.
+Proceso Nivel 1: Sub procesos en que se desplieguen los procesos de nivel 0.
+
+Producto: Es el resultado de un proceso, entendido como los bienes y servicios que recibe una persona, unidad de organización o institución, que permiten satisfacer sus necesidades y expectativas.
+Programa curricular: Propuesta educativa en constante proceso de construcción y contextualización, que mediante la interacción prácticateoría- praxis se enlace a la sociedad y la educación, potenciando el involucramiento de sus actores en la problemática socioeducativa, como generadora del aprendizaje, en la formación del ciudadano crítico-reflexivo en una cultura democrática.
+Proyección social: Toda intervención de la comunidad universitaria para solucionar los problemas de las personas y la comunidad con la aplicación de ciencia, tecnología, su equipamiento e infraestructura según se requiera Registro: Es el formato, pero ya con datos concretos, es decir, un formato una vez que ha sido cumplimentado RENACYT: Es el Registro Nacional Científico, Tecnológico y de Innovación Tecnológica de las personas naturales, peruanas o extranjeras, que realizan actividades de ciencia, tecnología e innovación en el Perú. También, incluye a los peruanos que efectúan estas actividades en el extranjero, y extranjeros que no residen en el Perú, pero tienen un compromiso con una entidad peruana para desarrollar esas acciones en el país Responsabilidad social: Es el compromiso con la transformación de la realidad para lograr el bienestar y desarrollo social en todos sus niveles y dimensiones. Se manifiesta en las actividades propias de sus funciones académicas, investigativas, de extensión-proyección y de bienestar, al interactuar con la comunidad interna y externa. Involucra a toda la comunidad universitaria que actúa en un marco ético, transparente y de rendición de cuentas, aplicando sus principios y valores para lograr los fines de la universidad.
+
+Responsable del proceso: Es quien tiene la responsabilidad y la autoridad definida para diseñar, implementar, controlar y mejorar los procesos a su cargo, con el propósito de asegurar que se cumpla el resultado previsto.
+También es conocido como dueño del proceso.
+
+Sociedad: Conjunto de personas o instituciones que no cuentan con un vínculo con la FDCP de la UNMSM, pero se ven favorecidos como resultado del desarrollo de sus funciones.
+
+Titulado: El Título Profesional, o Licenciatura, está estrechamente relacionado con el grado de Bachiller y se otorga exclusivamente por la universidad en la que se obtuvo dicho grado. Su obtención implica que el bachiller apruebe una tesis o trabajo de suficiencia profesional.
+
+Unidades de organización: Conjunto de unidades agrupadas por nivel organizacional al interior de la facultad.
+
+Unidades académicas: Conformada por las direcciones y personal de apoyo de las unidades de organización como: Vicedecanato Académico, Vicedecanato de Investigación y Posgrado, Unidad de Posgrado, Unidad de Investigación, CERSEU, Dirección de Escuela, Dirección de Departamento, etc.
+
+Unidades usuarias: Conformada por la jefaturas y personal de apoyo de las unidades de organización como: DA, USGOM, Unidad del Personal, UEI, UPPR, UMRAGT, Unidad de Economía, EP, etc.
+
+2. Siglas CERSEU: Centro de Responsabilidad Social y Extensión Universitaria DGA: Dirección General de Administración DGRS: Dirección General de Responsabilidad Social EP: Escuela Profesional FDCP: Facultad de Derecho y Ciencia Política MCC: Módulo de Certificados y Constancias perteneciente al SGD/FD MAGPROF: Manual de Gestión por Procesos de la Facultad MAT: Módulo de Atención de Trámites perteneciente al SGD/FD MOF: Manual de Organización y Funciones.
+
+OCCAA: Oficina Central de Calidad Académica y Acreditación OGCRI: Oficina General de Cooperación y Relaciones nacionales e interinstitucionales OGPL: Oficina General de Planificación OR: Oficina de Racionalización PEI: Plan Estratégico Institucional de la UNMSM PE: Procesos estratégicos PM: Procesos misionales PS: Procesos de soporte POI: Plan Operativo Institucional RAIS: Registro de Actividades de Investigación RD: Resolución Decanal RO: Recursos ordinarios ROF: Reglamento de Organización y Funciones RR: Resolución Rectoral SGD: Sistema de Gestión Documental SGCOE: Sistema de Gestión de calidad para Organizaciones Educativas SUM: Sistema Único de Matricula TIC: Tecnología de Información y Comunicación UMRAGT: Unidad de Matricula, Registros Académicos, Grados y Títulos UNMSM: Universidad Nacional Mayor de San Marcos UEI: Unidad de Estadística e Informática UPPR: Unidad de Planificación, Presupuesto y Racionalización USGOM: Unidad de Servicios Generales Operacionales y Mantenimiento VRAP: Vicerrectorado Académico de Pregrado VRIP: Vicerrectorado de Investigación y Posgrado
+
+VII. RESPONSABLES DE LA IMPLEMENTACIÓN DE LA GESTIÓN
+POR PROCESOS EN LA FACULTAD
+
+Los responsables de la implementación de la gestión por procesos en la Facultad de Derecho y Ciencia Política son los miembros de la Comisión de Gestión por Procesos de la Facultad, el cual está conformado por:
+
+CARGO: Decano; NOMBRE Y APELLIDO: Víctor Enrique Toro Llanos.
+CARGO: Vicedecano Académico; NOMBRE Y APELLIDO: Jorge G. Gutiérrez Tudela.
+CARGO: Vicedecano de Investigación y Posgrado; NOMBRE Y APELLIDO: Carlos Antonio Pérez Ríos.
+CARGO: Director de Escuela Profesional de Derecho; NOMBRE Y APELLIDO: Chedorlaomer Rubén Gonzales Espinoza.
+CARGO: Director de Escuela Profesional de Ciencia Política; NOMBRE Y APELLIDO: José Félix Palomino Manchego.
+CARGO: Director del Centro de Responsabilidad Social y Extensión Universitaria; NOMBRE Y APELLIDO: Miguel Ángel Tapia Cabañín.
+CARGO: Jefe de la Unidad de Planificación, Presupuesto y Racionalización(e); NOMBRE Y APELLIDO: Edward José Huamán Gil.
+CARGO: Jefe de la Oficina de Calidad Académica y Acreditación; NOMBRE Y APELLIDO: Pedro Gustavo Cueto Chuman.
+CARGO: Directora Administrativa; NOMBRE Y APELLIDO: Diana Ccahuay Garriazo.
+
+VIII. ROLES DEL EQUIPO DE GESTIÓN POR PROCESOS
+
+Se define los siguientes roles:
+
+1. Responsable del proceso:
+- Facilitar o asegurar la disponibilidad de los recursos para la aplicación de las disposiciones contenidas en el presente manual en los procesos a su cargo.
+- Resolver los casos de controversia que se puedan generar en el marco de lo establecido en el presente MAGPROF.
+
+- Revisar y elevar lo resuelto por el responsable del proceso al Decanato de la FDCP para la aprobación de la documentación generada.
+
+- Consolidar las sugerencias y observaciones de los participantes del equipo técnico.
+
+- Realizar el seguimiento de los acuerdos de las reuniones de la Comisión de Gestión por Procesos.
+
+2. Participantes Unidades de organización de la entidad con conocimiento técnico de los procesos en los que se desempeña. Tiene los siguientes roles:
+
+- Proporcionar información relevante de los procesos en los que se desempeña de acuerdo a lo requerido.
+
+- Elaborar la documentación (mapas, fichas técnicas, diagramas de procesos, entre otros).
+
+3. Facilitador metodológico La Oficina de Racionalización de la UNMSM es quién proporciona los conocimientos técnicos sobre gestión por procesos y tiene los siguientes roles:
+- Brindar retroalimentación a la Comisión de Gestión de Procesos de la Facultad.
+
+- Conducir, orientar y brindar asistencia técnica a la Comisión de Gestión de Procesos de la Facultad en la aplicación del modelo planteado en el presente MAGPROF.
+- Revisar y dar conformidad sobre los aspectos técnicos contenidos en el presente MAGPROF.
+
+IX. Determinación de procesos, primera fase de la implementación de la gestión por procesos Implica la identificación de los procesos de la Facultad y la caracterización de los elementos que lo conforman, de acuerdo a los pasos mostrados en el siguiente gráfico:
+
+Ilustración 1: Ilustración 2: Gráfico N° 1. Adaptado de: Norma Técnica N° 001-2018-PCM/SGP, “Norma Técnica para la implementación de la gestión por procesos en las entidades de la administración pública”, (p.6)
+
+9.1. Identificación de productos La satisfacción de grupos interés constituyen el producto final del despliegue de los procesos misionales del mapa de procesos de la facultad, desarrollado por el equipo de gestión por procesos, en el marco de la Ley Universitaria y el Estatuto vigente.
+
+9.1.1 Identificación de productos de los procesos estratégicos Matriz personas – bienes y/o servicios PE03_F02: PE02_F02 Gestión de calidad y Relaciones.
+Bienes o servicios Personas: Planeamiento; PE03_F02: mejora continua nacionales e internacionales.
+Bienes o servicios Personas: e d s o tn e m u c o D o tn e im a e n a lp e d s o v ita m ro n e d y n ó ic a z in a g ro n ó its e g o ts e u p u s e rP a ru tlu c e d s o tn e m u c o D; PE03_F02: d a d ila c e d e d s o tn e m u c o D e d o tn e im a ru g e s a a u n itn o c n ó ic a u la v e o tu A s e n o ic a tid e rc A s e n o ic a c ifitre C s o c ifíc e p s e s o in e v n o C s- a c itc á rp s o in e v n o C s e la n o is e fo rp y e rp.
+Bienes o servicios Personas: X; PE03_F02: X.
+Bienes o servicios Personas: X; PE03_F02: X.
+Bienes o servicios Personas: X; PE03_F02: X.
+Bienes o servicios Personas: X; PE03_F02: X.
+Bienes o servicios Personas: X.
+Bienes o servicios Personas: Grupos de interés X externos; PE03_F02: X.
+Bienes o servicios Personas: X.
+Bienes o servicios Personas: X.
+Bienes o servicios Personas: X UNMSM; PE03_F02: X.
+Bienes o servicios Personas: X privadas; PE03_F02: X.
+Bienes o servicios Personas: X.
+
+9.1.2 Identificación de productos de los procesos misionales Matriz personas – bienes y/o servicios
+
+M01_F02 Formación: académica integral; M02_F2 Gestión de: investigación sociedad.
+M01_F02 Formación: s o b a lís y s e ra lu c irru c s a m a rg o rP a z n a ñ e s n e e d o ic iv re S e ja z id n e rp a e d n ó ic a u la v E e tn a id u ts e le d o ñ e p m e s e d la o tn e im iu g e s e d e m ro fn I s o d a lu o ti t /y s o d a u d a rg ,s o d a s e rg E s o d a u d a rg e d y s o d a s e rg e e d o tn e im iu g e s e d e m ro fn I; M02_F2 Gestión de: e d a ire ta m n e s e tim á r y t s o tn e im id e c o rp n e a íro s e s A n ó ic a g its e v n i n ó ic a g its e v n e i d a ire ta m n e s e re lla y t s e n o ic a tic a p a C e d o ja b a ,o r t rb e i l d s o lu típ a c o s o rb ,s i l o lu c ítrA .s is e t o n ó ic a g its e v n i le n e n ó its e G a ts iv e a r n l e s o lu c ítra e d n ó ic a c ilb u P o ita g its e v n I tE s iru I a n re c u L s is e tre b y C n e s is e e t d n ó ic a c ilb u P a ira tis re v in u n ó is n e tx e e d s e d a d iv itc A n ó is u fid e d s e d a d iv itc A la ru tlu c n ó is n e tx e e d s e d a d iv itc A.
+Bienes o servicios Personas: Decanato; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Unidad usuaria; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Docentes; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Estudiantes; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Egresados y graduados; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Grupos de interés externos; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Sociedad; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Otras Facultades; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Dependencia s de la UNMSM; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Instituciones públicas o privadas; M01_F02 Formación: X; M02_F2 Gestión de: X.
+Bienes o servicios Personas: Público en general; M01_F02 Formación: X; M02_F2 Gestión de: X.
+
+9.1.3 Identificación de productos de los procesos de soporte Matriz personas – bienes y/o servicios PS01_F02 Gestión de servicios de apoyo a los procesos misionales: s e tn a c a V s e tn a s e r g n I s o d a lu c ir ta M e d e m r o fn I la ic o s n ó ic a u la v e ,a ír o s e s A n ó ic a tn e ir o d u la s a s o d a n o ic a le r ,a c ig ó lo c is p ,a c is íf .a c ig ó g a d e p o c is p e d n ó ic a lu c r iC o c ifá r g o ilb ib la ir e ta m.
+Bienes o servicios Persona: Decanato; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Unidades usuarias; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Docentes; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Estudiantes; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Egresados y graduados; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Otras Facultades; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+Bienes o servicios Persona: Público general; PS01_F02 Gestión de servicios de apoyo a los procesos misionales: X.
+
+Matriz personas – bienes y/o servicios PS01_F02 Gestión de servicios de apoyo administrativo: s o s e r g n n i ó ic u c e je e d n ó ic a ilic n o c e d a tc A s o s e r g e n ó ic u c e je e d n ó ic a ilic n o c e d a tc A e tn e te p m o c la n o s r e P s o d ir iu q d a s o ic iv r e s y s e n e iB a r u tc u r ts e a r f n i , n ó ic a la t s n i e d o tn e im in e t n a M s o p iu q e y n ó ic a m r o fn o i s o tn e v e e d n ó ic a c ilb u P.
+Bienes o servicios Personas: Decanato; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Unidades usuarias; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Docentes; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Estudiantes; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Egresados y graduados externos; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Sociedad (una comunidad en específico); PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Otras Facultades; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: UNMSM; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Instituciones públicas o privadas; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+Bienes o servicios Personas: Público en general; PS01_F02 Gestión de servicios de apoyo administrativo: X.
+
+9.2. Identificación de los procesos Siguiendo la metodología y la normatividad vigente se han identificado los procesos misionales relacionados con la razón de ser de la facultad; los estratégicos que determinan las políticas, objetivos y metas; y, los de soporte que brindan los recursos para un desarrollo eficaz y eficiente. A continuación, se muestran los procesos identificados:
+
+PROCESOS NIVEL 0
+N°: 01; Misionales: Formación académica integral; N°: 01; Estratégicos: Planeamiento; N°: 01; Soporte o de Apoyo: Gestión de servicios de apoyo a los procesos misionales.
+N°: 02; Misionales: Gestión de investigación; N°: 02; Estratégicos: Gestión de calidad y mejora continua; N°: 02; Soporte o de Apoyo: Gestión de servicios de apoyo administrativo.
+N°: 03; Misionales: Vinculación con la sociedad; N°: 03; Estratégicos: Relaciones nacionales e internacionales.
+
+Los procesos descritos, así como sus correspondientes productos, han sido registrados en la tabla de “Relación de macroproceso – producto” (Ver anexo 1), como parte complementaria del Paso 1.
+
+Representación de los procesos identificados 9.3 Caracterización de los procesos 9.3.1 Ficha Técnica de los Procesos Estratégicos
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PE.01_F02 Planeamiento: Formular, evaluar los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Proceso: Indicador; PE.01_F02 Planeamiento: Porcentaje de estudiantes, docentes y administrativos satisfechos con la formulación, evaluación de los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Proceso: Finalidad del Indicador; PE.01_F02 Planeamiento: Identificar el porcentaje de estudiantes, docentes y administrativos satisfechos con la formulación, evaluación de los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Proceso: Fórmula; PE.01_F02 Planeamiento: (N/D) * 100 Especificación técnica: N: Número de estudiantes, docentes y administrativos encuestados satisfechos con la formulación, evaluación de los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad. D: Número de estudiantes, docentes y administrativos encuestados sobre la formulación, evaluación de los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Proceso: Unidad de Medida; PE.01_F02 Planeamiento: Porcentaje.
+Proceso: Frecuencia; PE.01_F02 Planeamiento: Anual.
+Proceso: Oportunidad de Medida; PE.01_F02 Planeamiento: Diciembre.
+Proceso: Año; PE.01_F02 Planeamiento: Logros Esperados.
+Proceso: Año; PE.01_F02 Planeamiento: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta; PE.01_F02 Planeamiento: 43.5% 44.9% 45.8% 46.9% 47.9% 48.8% 49% 50.4%.
+Proceso: Fuente de datos; PE.01_F02 Planeamiento: Base de datos de resultados de encuestas de satisfacción.
+Proceso: Responsable; PE.01_F02 Planeamiento: Jefe de la Unidad de Planificación, Presupuesto y Racionalización.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PE.01_F02 Planeamiento: Estratégico.
+Nombre del proceso: Responsable del proceso; PE.01_F02 Planeamiento: Jefe de la Unidad de Planificación, Presupuesto y Racionalización.
+Nombre del proceso: Objetivo del proceso; PE.01_F02 Planeamiento: Formular, evaluar los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Nombre del proceso: Indicador de desempeño; PE.01_F02 Planeamiento: Porcentaje de estudiantes, docentes y administrativos satisfechos con la formulación, evaluación de los documentos de planeamiento, documentos normativos de organización y de gestión, presupuestos, orientado a fortalecer los procesos misionales en la Facultad.
+Nombre del proceso: Producto; PE.01_F02 Planeamiento: • Documentos de planeamiento. • Presupuesto • Documentos normativos • Cuadro de necesidades de organización y de gestión.
+Nombre del proceso: Persona que recibe el producto; PE.01_F02 Planeamiento: • Decanato • Sociedad • Unidad usuaria • Otras facultades • Docentes • Dependencias de la • Estudiantes UNMSM • Egresados y graduados • Instituciones públicas o • Grupos de interés privadas externos • Público en general.
+Nombre del proceso: Elementos de entrada; PE.01_F02 Planeamiento: • Plan Estratégico Institucional (PEI) de la UNMSM • Ley Universitaria, Estatuto, • Asignación del marco Reglamento de presupuestal por la OGPL Organización y Funciones • Directiva para la (ROF). elaboración del • Directiva para la MAGPROF elaboración de los Planes • Norma Técnica N.º 001- Estratégicos de 2018-PCM/SGP Facultades, Directiva para la elaboración del Plan Operativo.
+Nombre del proceso: Controles:; PE.01_F02 Planeamiento: • Reuniones de revisión y validación de la Comisión de Planeamiento. • Asesoría de la OGPL • Reuniones de revisión con la Unidades y Direcciones respecto a las metas y actividades operativas para la formulación del Plan Operativo.
+
+• Reuniones de revisión entre UPRR, Decanato, Dirección Administrativa, Unidad de Economía para la distribución del presupuesto. • Reuniones de revisión de la Comisión de Gestión por Procesos. • Resultados del indicador de desempeño del proceso • Cumplimiento de normativas relacionadas al proceso Recursos
+Recursos humanos: Instalaciones; • Personal docente o no docente: • Oficina.
+Recursos humanos: Sistemas informáticos; • Personal docente o no docente: 1. Sistemas internos: • Sistema Integral de Gestión Financiera-Quipucamayoc (SIGF-Quipucamayoc) - Formulación multianual del POI • Sistema Integral de Gestión Financiera-Quipucamayoc (SIGF-Quipucamayoc) - Evaluación del POI Quipu 2.0 • Sistema Integral de Gestión Financiera-Quipucamayoc (SIGF-Quipucamayoc) - Quipu 2.0 • Sistema de Gestión Documental con Firma Digital (SGD/DF) 2. Sistemas externos: • Aplicativo CEPLAN V0.1.
+Recursos humanos: Equipos; • Personal docente o no docente: • Computadora • Impresora • Entre otros.
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PE.02_F02 Gestión de calidad y mejora continua: Gestionar, promover y hacer seguimiento a las mejoras conducentes al cumplimiento de los objetivos estratégicos contemplados en el Plan Estratégico de la Facultad.
+Proceso: Indicador; PE.02_F02 Gestión de calidad y mejora continua: Porcentaje de escuelas acreditadas.
+Proceso: Finalidad del Indicador; PE.02_F02 Gestión de calidad y mejora continua: Determinar el porcentaje de escuelas acreditadas.
+Proceso: Fórmula; PE.02_F02 Gestión de calidad y mejora continua: (N/D) * 100 Especificación técnica: N: Número de escuelas acreditadas D: Número de escuelas totales.
+Proceso: Unidad de Medida; PE.02_F02 Gestión de calidad y mejora continua: Porcentaje.
+Proceso: Frecuencia; PE.02_F02 Gestión de calidad y mejora continua: Anual.
+Proceso: Oportunidad de Medida; PE.02_F02 Gestión de calidad y mejora continua: Diciembre 2026.
+Proceso: Año; PE.02_F02 Gestión de calidad y mejora continua: Línea Logros Esperados Base.
+Proceso: Año; PE.02_F02 Gestión de calidad y mejora continua: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta; PE.02_F02 Gestión de calidad y mejora continua: 0 2.
+Proceso: Fuente de datos; PE.02_F02 Gestión de calidad y mejora continua: Reporte de autoevaluación (niveles de logro).
+Proceso: Responsable; PE.02_F02 Gestión de calidad y mejora continua: Oficina de Calidad Académica y Acreditación.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PE.03_F02 Gestión de calidad y mejora continua: Estratégico.
+Nombre del proceso: Responsable del proceso; PE.03_F02 Gestión de calidad y mejora continua: Jefe de la Oficina de Calidad Académica y Acreditación.
+Nombre del proceso: Objetivo del proceso; PE.03_F02 Gestión de calidad y mejora continua: Gestionar, promover y hacer seguimiento a las mejoras conducentes al cumplimiento de los objetivos estratégicos contemplados en el Plan Estratégico de la Facultad.
+Nombre del proceso: Indicador de desempeño; PE.03_F02 Gestión de calidad y mejora continua: Porcentaje de escuelas acreditadas.
+Nombre del proceso: Producto; PE.03_F02 Gestión de calidad y mejora continua: • Documentos de cultura de calidad • Documentos de aseguramiento de calidad • Documentos de mejora continua • Autoevaluación • Acreditaciones • Certificaciones.
+Nombre del proceso: Persona que recibe el producto; PE.03_F02 Gestión de calidad y mejora continua: • Decano • Unidad usuaria • Docentes • Estudiantes • Dependencias de la UNMSM.
+Nombre del proceso: Elementos de entrada; PE.03_F02 Gestión de calidad y mejora continua: • Presupuesto para la ejecución de actividades planificadas. • Marcos normativos (Modelo SINEACE 2016, Norma ISO 9001:2015, ISO 21001:2018) • Requerimiento del OCCAA.
+Nombre del proceso: Controles: Recursos; PE.03_F02 Gestión de calidad y mejora continua: • Asignación de representante de la dirección del SGCOE. • Planificación de presupuesto para la ejecución de actividades en el POI y cuadro de necesidades. • Informes mensuales de ejecución POI • Resultados del indicador de desempeño del proceso • Cumplimiento de normativas relacionadas al proceso.
+Nombre del proceso: Recursos humanos; PE.03_F02 Gestión de calidad y mejora continua: • Personal docente o no docente.
+Nombre del proceso: Instalaciones; PE.03_F02 Gestión de calidad y mejora continua: • Oficina.
+
+Sistemas informáticos: Equipos; I. SISTEMAS INTERNOS: • Libro de Reclamaciones (virtual) • Sistema de Gestión Documental con Firma Digital (SGD/DF)- Módulo MAT • DRIVE del SGCOE-FDCP II. SISTEMAS EXTERNOS: • Sistema de Autoevaluación de Universidades (SAE ESU): SINEACE • Sistema de Evaluación Externa (SEVEX): SUNEDU: • Computadora • Impresora • Entre otros.
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PE.03_F02 Relaciones nacionales e internacionales: Promover la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre con el fin de fortalecer la calidad educativa e investigativa del docente y estudiante.
+Proceso: Indicador; PE.03_F02 Relaciones nacionales e internacionales: Porcentaje de satisfacción sobre la promoción de la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre.
+Proceso: Finalidad del Indicador; PE.03_F02 Relaciones nacionales e internacionales: Determinar el porcentaje de satisfacción del docente y estudiante sobre la promoción de la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre.
+Proceso: Fórmula; PE.03_F02 Relaciones nacionales e internacionales: (N/D) * 100 Especificación técnica: N: Número de estudiantes y docentes encuestados satisfechos sobre la promoción de la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre. D: Número total de estudiantes y docentes encuestados sobre la promoción de la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre.
+Proceso: Unidad de Medida; PE.03_F02 Relaciones nacionales e internacionales: Porcentaje.
+Proceso: Frecuencia; PE.03_F02 Relaciones nacionales e internacionales: Anual.
+Proceso: Oportunidad de Medida; PE.03_F02 Relaciones nacionales e internacionales: Diciembre.
+Proceso: Año; PE.03_F02 Relaciones nacionales e internacionales: Logros Esperados.
+Proceso: Año; PE.03_F02 Relaciones nacionales e internacionales: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta; PE.03_F02 Relaciones nacionales e internacionales: 59.1% 60.4% 61% 62.2% 63.4% 64% 65.1% 66.4%.
+Proceso: Fuente de datos; PE.03_F02 Relaciones nacionales e internacionales: Base de datos de resultados de encuestas de satisfacción.
+Proceso: Responsable; PE.03_F02 Relaciones nacionales e internacionales: Vicedecano Académico.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PE.02_F02 Relaciones nacionales e internacionales: Estratégico.
+Nombre del proceso: Responsable del proceso; PE.02_F02 Relaciones nacionales e internacionales: Vicedecano Académico.
+Nombre del proceso: Objetivo del proceso; PE.02_F02 Relaciones nacionales e internacionales: Promover la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre con el fin de fortalecer la calidad educativa e investigativa del docente y estudiante.
+Nombre del proceso: Indicador de desempeño; PE.02_F02 Relaciones nacionales e internacionales: Porcentaje de satisfacción sobre la promoción de la movilidad académica mediante las Relaciones nacionales e interinstitucionales y la cooperación nacional e internacional de la facultad, y el acceso a prácticas pre.
+Nombre del proceso: Producto; PE.02_F02 Relaciones nacionales e internacionales: • Convenios específicos • Convenios prácticas-pre y profesionales.
+Nombre del proceso: Persona que recibe el producto; PE.02_F02 Relaciones nacionales e internacionales: • Decano • Docentes • Vicedecano Académico • Estudiantes.
+Nombre del proceso: Elementos de entrada; PE.02_F02 Relaciones nacionales e internacionales: • Carta de presentación suscrita por el representante legal se la institución • Proyecto convenio específico.
+Nombre del proceso: Controles: Recursos; PE.02_F02 Relaciones nacionales e internacionales: • Reuniones de revisión de representante con la institución • Resultados del indicador de desempeño del proceso. • Cumplimiento de normativas relacionadas al proceso.
+Nombre del proceso: Recursos humanos; PE.02_F02 Relaciones nacionales e internacionales: • Personal docente o no docente.
+Nombre del proceso: Instalaciones; PE.02_F02 Relaciones nacionales e internacionales: • Oficinas, aulas, auditorios.
+Nombre del proceso: Sistemas informáticos; PE.02_F02 Relaciones nacionales e internacionales: I. SISTEMAS INTERNOS: II. SISTEMAS • Sistema de Gestión EXTERNOS: Documental con Firma • No presenta Digital (SGD/DF).
+Nombre del proceso: Equipos; PE.02_F02 Relaciones nacionales e internacionales: • Computadora • Impresora • Entre otros.
+
+9.3.2 Ficha Técnica de los Procesos Misionales
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PM.01_F02 Formación académica integral: Garantizar una formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Proceso: Indicador; PM.01_F02 Formación académica integral: Porcentaje de estudiantes encuestados que están satisfechos con la formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Proceso: Finalidad del Indicador; PM.01_F02 Formación académica integral: Determinar el porcentaje de estudiantes encuestados que están satisfechos con la formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Proceso: Fórmula; PM.01_F02 Formación académica integral: (N/D) * 100 Especificación técnica: N: Número de estudiantes encuestados que están satisfechos con la formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados. D: Número de encuestados totales respecto a la formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Proceso: Unidad de Medida; PM.01_F02 Formación académica integral: Porcentaje.
+Proceso: Frecuencia; PM.01_F02 Formación académica integral: Anual.
+Proceso: Oportunidad de Medida; PM.01_F02 Formación académica integral: Diciembre.
+Proceso: Año; PM.01_F02 Formación académica integral: Línea Logros Esperados Indicador 1 Base.
+Proceso: Año; PM.01_F02 Formación académica integral: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta; PM.01_F02 Formación académica integral: 59.98% 60.1% 61% 62.4% 63.5% 64.5% 65.3% 66.9% 67.8%.
+
+Fuente de datos: Responsable; Base de datos de resultados de encuestas de satisfacción: Escuelas Profesionales Director de Unidad de Posgrado.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PM.01_F02 Formación académica integral: Misional.
+Nombre del proceso: Responsable del proceso; PM.01_F02 Formación académica integral: Vicedecanato Académico.
+Nombre del proceso: Objetivo del proceso; PM.01_F02 Formación académica integral: Garantizar una formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Nombre del proceso: Indicador de desempeño; PM.01_F02 Formación académica integral: Porcentaje de estudiantes encuestados que están satisfechos con la formación académica integral y el logro de competencias, diseñando programas curriculares pertinentes, promoviendo el desarrollo docente, calidad en la enseñanza y aprendizaje, el acompañamiento continuo del desempeño estudiantil y el seguimiento de los egresados.
+Nombre del proceso: Producto; PM.01_F02 Formación académica integral: • Programa curricular y sílabos • Servicio de enseñanza • Evaluación de aprendizaje • Informe de seguimiento al desempeño del estudiante • Egresados, graduados y/o titulados Informe de seguimiento de egresados y de graduados.
+Nombre del proceso: Persona que recibe el producto; PM.01_F02 Formación académica integral: • Grupos de Interés externos • Decanato • Sociedad • Unidades usuarias • Dependencias de la • Docentes UNMSM • Estudiantes • Instituciones públicas o • Egresados y graduados privadas • Público en general.
+Nombre del proceso: Elementos de entrada; PM.01_F02 Formación académica integral: • Marcos normativos del VRAP y la Facultad (Guía para el diseño y actualización curricular, Modelo Educativo, Reglamento de asignación de carga académica docente, Reglamento general de estudios de posgrado, Reglamento general de evaluación del aprendizaje de estudiantes de pregrado) • Investigación de contexto o estudio de demanda • Seguimiento a egresados y logro de objetivos educacionales. • Perfil de ingreso en pregrado según el modelo educativo, • Aportes de grupos de interés internos y externos.
+Nombre del proceso: Controles:; PM.01_F02 Formación académica integral: • Jornadas curriculares para la revisión de pertinencia del perfil del egreso y objetivos educacionales. • Reuniones de revisión de alineamiento del Programa curricular.
+
+con las sumillas de los cursos. • Revisión, verificación y validación del sílabo por el Departamento Académico en pre grado y coordinadores académicos en posgrado. • Monitoreo y seguimiento del cumplimiento de los sílabos por las Escuelas profesionales en pregrado, coordinadores académicos en posgrado • Revisión de matriculados en el SUM. • Atención de quejas, reclamos o apelaciones de los estudiantes en relación a la enseñanza o resultados de la evaluación. • Asignación de tutores para estudiantes observados (con 2da o 3era repitencia) • Informe de seguimiento a los tutorando elaborado por los tutores. • Resultados del indicador de desempeño del proceso. • Cumplimiento de normativas relacionadas al proceso Recursos
+Recursos humanos: Instalaciones; • Personal docente o no docente: • Aulas, laboratorios informáticos, auditorio, sala de conferencias.
+Recursos humanos: Sistemas informáticos; • Personal docente o no docente: I. SISTEMAS INTERNOS: • SGD/DF • MAT • SUM • Correos institucionales II. SISTEMAS EXTERNOS: • Sistema de Moodle • Sistema de Información Universitaria - SUNEDU (SIU) • Sistema de Seguimiento de Egresados de Universidades (SISEU).
+Recursos humanos: Equipos; • Personal docente o no docente: • Computadora • Impresora • Entre otros.
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PM.02_F02 Gestión de investigación: Coordinar y organizar actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Proceso: Indicador; PM.02_F02 Gestión de investigación: Porcentaje de satisfacción de los estudiantes y docentes sobre la coordinación y organización de actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Proceso: Finalidad del Indicador; PM.02_F02 Gestión de investigación: Determinar el porcentaje de satisfacción de los estudiantes y docentes sobre la coordinación y organización de actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Proceso: Fórmula; PM.02_F02 Gestión de investigación: (N/D) * 100 Especificación técnica: N: Número de estudiantes y docentes que están satisfechos sobre la coordinación y organización de actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad. D: Número de estudiantes y docentes encuestados sobre la coordinación y organización de actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Proceso: Unidad de Medida; PM.02_F02 Gestión de investigación: Porcentaje.
+Proceso: Frecuencia; PM.02_F02 Gestión de investigación: Anual.
+Proceso: Oportunidad de Medida; PM.02_F02 Gestión de investigación: Diciembre.
+Proceso: Año; PM.02_F02 Gestión de investigación: Línea Logros Esperados Base.
+Proceso: Año; PM.02_F02 Gestión de investigación: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta); PM.02_F02 Gestión de investigación: 40.4% 41.5% 42.4% 43.4% 44.5% 45.6% 46.6% 47.5%.
+Proceso: Fuente de datos; PM.02_F02 Gestión de investigación: Base de datos de encuesta de satisfacción Vicedecanato de Investigación y Posgrado.
+Proceso: Responsable; PM.02_F02 Gestión de investigación: Vicedecanato de Investigación y Posgrado.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PM.02_F02 Gestión de investigación: Misional.
+Nombre del proceso: Responsable del proceso; PM.02_F02 Gestión de investigación: Vicedecanato de Investigación y Posgrado.
+Nombre del proceso: Objetivo del proceso; PM.02_F02 Gestión de investigación: Coordinar y organizar actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Nombre del proceso: Indicador de desempeño; PM.02_F02 Gestión de investigación: Porcentaje de satisfacción de los estudiantes y docentes sobre la coordinación y organización de actividades que promueven la investigación y la publicación de los trabajos de investigación en la Facultad.
+Nombre del proceso: Producto; PM.02_F02 Gestión de investigación: • Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación.
+Nombre del proceso: Persona que recibe el producto; PM.02_F02 Gestión de investigación: • Decanato • Unidades usuarias • Docentes • Estudiantes • Egresados y Graduados • Grupos de Interés externos • Sociedad • Público General.
+Nombre del proceso: Elementos de entrada; PM.02_F02 Gestión de investigación: • Marcos normativos del VRIP.
+Nombre del proceso: Controles:; PM.02_F02 Gestión de investigación: • Seguimiento mediante el RAIS • Registros de asistencias de docentes y estudiantes. • Reportes del VRIP sobre investigación • RD de reconocimiento de taller de investigación docente. • Asesoría y capacitación en el uso turnitin • Resultados del indicador de desempeño del proceso. • Cumplimiento de normativas relacionadas al proceso.
+
+Recursos
+Recursos humanos: Instalaciones; • Personal docente o no docente: • Oficinas, auditorios.
+Recursos humanos: Sistemas informáticos; • Personal docente o no docente: I. SISTEMAS INTERNOS: • SGD/DF • RAIS • Repositorio Cybertesis • Revista “Lucerna Iuris Et Investigatio” II. SISTEMAS EXTERNOS: • RENACYT registro de investigadores.
+Recursos humanos: Equipos; • Personal docente o no docente: • Computadora • Impresora • Entre otros.
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PM.03_F02 Vinculación con la sociedad: Promover la intervención de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión creando espacios de interacción académica, científica y/o social entre la universidad, la comunidad, el Estado y/o la empresa.
+Proceso: Indicador; PM.03_F02 Vinculación con la sociedad: Tasa de crecimiento de intervención de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión.
+Proceso: Finalidad del Indicador; PM.03_F02 Vinculación con la sociedad: Determinar la tasa de crecimiento de intervención de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión.
+Proceso: Fórmula; PM.03_F02 Vinculación con la sociedad: (1-(N/D)) *100% Especificación técnica: N: Número docentes y estudiantes que intervienen en actividades y proyectos de responsabilidad social universitaria y su difusión. D: Número de docentes y estudiantes totales de la Facultad.
+Proceso: Unidad de Medida; PM.03_F02 Vinculación con la sociedad: Tasa.
+Proceso: Frecuencia; PM.03_F02 Vinculación con la sociedad: Anual.
+Proceso: Oportunidad de Medida; PM.03_F02 Vinculación con la sociedad: Diciembre.
+Proceso: Año; PM.03_F02 Vinculación con la sociedad: Línea Logros Esperados Base.
+Proceso: Año; PM.03_F02 Vinculación con la sociedad: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta (tasa); PM.03_F02 Vinculación con la sociedad: 77.5% 78.6% 79.7% 80.6% 81.6% 82.7% 83.5% 84.6%.
+Proceso: Fuente de datos; PM.03_F02 Vinculación con la sociedad: Base de datos docentes y estudiantes que intervienen de actividades de responsabilidad social.
+Proceso: Responsable; PM.03_F02 Vinculación con la sociedad: Director de CERSEU.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PM03_F02 Vinculación con la sociedad: Misional.
+Nombre del proceso: Responsable del proceso; PM03_F02 Vinculación con la sociedad: Director de CERSEU.
+Nombre del proceso: Objetivo del proceso; PM03_F02 Vinculación con la sociedad: Promover la intervención de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión creando espacios de interacción académica, científica y/o social entre la universidad, la comunidad, el Estado y/o la empresa.
+Nombre del proceso: Indicador de desempeño; PM03_F02 Vinculación con la sociedad: Tasa de crecimiento de intervención de docentes y estudiantes en actividades y proyectos de responsabilidad social universitaria y su difusión.
+Nombre del proceso: Producto; PM03_F02 Vinculación con la sociedad: • Actividades de proyección social • Actividades de extensión universitaria • Actividades de difusión • Actividades de extensión cultural.
+Nombre del proceso: Persona que recibe el producto; PM03_F02 Vinculación con la sociedad: • Decanato • Sociedad • Unidades usuarias • Otras facultades • Docentes • Dependencia de la UNMSM • Estudiantes • Instituciones públicas o • Egresados privadas • Grupos de interés externos • Público en general.
+Nombre del proceso: Elementos de entrada; PM03_F02 Vinculación con la sociedad: • Marcos normativos de la DGRS (Modelo de responsabilida social universitaria de la UNMSM, Reglamento interno d responsabilidad social, etc.) • Propuesta de actividades de responsabilidad social d docentes, estudiantes u otros grupos de interés. • Requerimiento o invitaciones de la DGRS. • Convenios con grupos de interés • Invitaciones de grupos de interés.
+Nombre del proceso: Controles: Recursos; PM03_F02 Vinculación con la sociedad: • Revisión de los proyectos de responsabilidad social por CERSEU para la aprobación. • Informe de actividades de responsabilidad social del docente a solicitud del Departamento Académico. • Resultados del indicador de desempeño del proceso. • Cumplimiento de normativas relacionadas al proceso.
+
+Recursos humanos: Instalaciones; • Personal docente o no docente: • Auditorio • Oficina.
+Recursos humanos: Sistemas informáticos; • Personal docente o no docente: I. Sistemas internos: • SGD/DF • MAT • MCC • Redes sociales II. Sistemas externos: • Google DRIVE.
+Recursos humanos: Equipos; • Personal docente o no docente: • Computadora • Impresora • Proyector • Entre otros.
+
+9.3.3 Ficha Técnica de los Procesos Soporte
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Brindar los servicios de apoyo a los procesos misionales mediante la gestión de admisión de estudiantes, registro de matrícula, trámites para la obtención de grados y títulos, conservación de documentación académica, así como también la gestión del bienestar estudiantil, docente y administrativo y la circulación de material bibliográfico.
+Proceso: Indicador; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Porcentaje de estudiantes y docentes satisfechos con los servicios de apoyo a los procesos misionales.
+Proceso: Finalidad del Indicador; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Determinar el porcentaje de estudiantes y docentes satisfechos con los servicios de apoyo a los procesos misionales.
+Proceso: Fórmula; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: (N/D) * 100 Especificación técnica: N: Número de estudiantes, docentes y administrativos encuestados satisfechos con los servicios de apoyo a los procesos misionales. D: Número de estudiantes, docentes y administrativos encuestados con los servicios de apoyo a los procesos misionales.
+Proceso: Unidad de Medida; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Porcentaje.
+Proceso: Frecuencia; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Anual.
+Proceso: Oportunidad de Medida; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Diciembre.
+Proceso: Año; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Línea Logros Esperados Base.
+Proceso: Año; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta); PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: 37.8% 38.6% 39.5% 40.3% 41.4% 42.3% 43.4% 44.8%.
+Proceso: Fuente de datos; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Base de datos de encuesta de satisfacción de estudiantes, docentes y administrativos.
+Proceso: Responsable; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Vicedecano Académico.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Soporte.
+Nombre del proceso: Responsable del proceso; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Vicedecanato Académico.
+Nombre del proceso: Objetivo del proceso; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Brindar los servicios de apoyo que complementen a los procesos misionales mediante la gestión admisión de estudiantes, registro de matrícula, trámites para la obtención de grados y títulos, conservación de documentación académica, así como también la gestión del bienestar estudiantil y la circulación de material bibliográfico.
+Nombre del proceso: Indicador de desempeño; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: Porcentaje estudiantes satisfechos con la gestión de admisión de estudiantes, registro de matrícula, trámites para la obtención de grados y títulos, conservación de documentación académica, así como también la gestión del bienestar estudiantil y la circulación de material bibliográfico.
+Nombre del proceso: Producto; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Vacantes e ingresantes • Informe de evaluación social • Matriculados • Asesoría, orientación • Diplomas de graduados y relacionados a salud física, titulados psicológica, psicopedagógica. • Circulación de material bibliográfico.
+Nombre del proceso: Persona que recibe el producto; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Unidades usuarias • Egresados y graduados • Docentes • Otras facultades • Estudiantes • Público general.
+Nombre del proceso: Elementos de entrada; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Marcos normativos (Reglamentos general de matrícula, estatuto, MOF, etc.) • Requerimientos de estudiantes, docentes, etc.
+Nombre del proceso: Controles: Recursos; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Resultados del indicador de desempeño de los procesos. • Cumplimiento de normativas relacionadas a los procesos.
+Nombre del proceso: Recursos humanos; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Personal docente o no docente.
+Nombre del proceso: Instalaciones; PS.01_F02 Gestión de servicios de apoyo a los procesos misionales: • Oficina, bibliotecas.
+
+Sistemas informáticos: Equipos; I. SISTEMAS INTERNOS: • SGD/DF • MAT • MCC • SGT • SUM • SCU • Symphony • Sistema de Biblioteca y Biblioteca Central II. SISTEMAS EXTERNOS: • No hay: • Computadora • Impresora • Entre otros.
+
+FICHA DE INDICADOR DE DESEMPEÑO
+Proceso: Objetivo; PS.02_F02 Gestión de servicios de apoyo administrativo: Gestionar y ejecutar adecuadamente los recursos a través del funcionamiento de los sistemas administrativos y funcionales.
+Proceso: Indicador; PS.02_F02 Gestión de servicios de apoyo administrativo: Porcentaje de ejecución presupuestal de la Facultad.
+Proceso: Finalidad del Indicador; PS.02_F02 Gestión de servicios de apoyo administrativo: Identificar el porcentaje de ejecución presupuestal de la Facultad.
+Proceso: Fórmula; PS.02_F02 Gestión de servicios de apoyo administrativo: (D/P) * 100 Especificación técnica: D: Saldo Devengado P: Presupuesto Inicial Modificado.
+Proceso: Unidad de Medida; PS.02_F02 Gestión de servicios de apoyo administrativo: Porcentaje.
+Proceso: Frecuencia; PS.02_F02 Gestión de servicios de apoyo administrativo: Anual.
+Proceso: Oportunidad de Medida; PS.02_F02 Gestión de servicios de apoyo administrativo: Enero (Año posterior).
+Proceso: Año; PS.02_F02 Gestión de servicios de apoyo administrativo: Línea Base Logros Esperados.
+Proceso: Año; PS.02_F02 Gestión de servicios de apoyo administrativo: 2024 2025 2026 2027 2028 2029 2030 2031 2032.
+Proceso: Meta; PS.02_F02 Gestión de servicios de apoyo administrativo: 100.
+Proceso: Fuente de datos; PS.02_F02 Gestión de servicios de apoyo administrativo: Reporte Quipucamayoc.
+Proceso: Responsable; PS.02_F02 Gestión de servicios de apoyo administrativo: Dirección Administrativa.
+
+FICHA TÉCNICA DEL PROCESO
+Nombre del proceso: Tipo de proceso; PS.01_F02 Gestión de servicios de apoyo administrativo: Soporte.
+Nombre del proceso: Responsable del proceso; PS.01_F02 Gestión de servicios de apoyo administrativo: Dirección Administrativa.
+Nombre del proceso: Objetivo del proceso; PS.01_F02 Gestión de servicios de apoyo administrativo: Gestionar y ejecutar adecuadamente los recursos a través del funcionamiento de los sistemas administrativos y funcionales.
+Nombre del proceso: Indicador de desempeño; PS.01_F02 Gestión de servicios de apoyo administrativo: Porcentaje de ejecución presupuestal de la Facultad.
+Nombre del proceso: Producto; PS.01_F02 Gestión de servicios de apoyo administrativo: • Capacitaciones en gestión administrativa • Atención de requerimientos administrativos • Ejecución presupuestal • Control de asistencia del personal • Gestión documental del personal • Equipamiento • Servicio de mantenimiento.
+Nombre del proceso: Persona que recibe el producto; PS.01_F02 Gestión de servicios de apoyo administrativo: • Decanato • Dirección administrativa • Unidad de Personal • Escuelas Profesionales • Estudiantes de pregrado • Estudiantes de posgrado • Docentes • Personal no docente • Oficina de Abastecimiento • Oficina General de Recursos Humanos.
+Nombre del proceso: Elementos de entrada; PS.01_F02 Gestión de servicios de apoyo administrativo: • Normativas de la UNMSM • Normativas de la facultad • Requerimientos de las unidades.
+Nombre del proceso: Controles: Recursos; PS.01_F02 Gestión de servicios de apoyo administrativo: • Informes y conformidad de ejecución de actividades • Reporte del control de asistencia y permanencia del personal • Informe de las capacitaciones realizadas • Resultados del indicador de desempeño del proceso • Informe de ejecución de cuadro de necesidades.
+Nombre del proceso: Recursos humanos; PS.01_F02 Gestión de servicios de apoyo administrativo: • Personal no docente.
+Nombre del proceso: Instalaciones; PS.01_F02 Gestión de servicios de apoyo administrativo: Oficinas administrativas equipadas.
+Nombre del proceso: Sistemas informáticos; PS.01_F02 Gestión de servicios de apoyo administrativo: I. SISTEMAS INTERNOS: • SIGF-Quipucamayoc • SGD.
+
+• MAT • Talenthums 9.4 Determinación de la secuencia e interrelación de los procesos Diagrama de interrelación entre macroprocesos de la Facultad de Derecho y Ciencia Política.
+
+9.4.1 Diagrama de interrelación entre macroprocesos de la Facultad – Procesos estratégicos 9.4.2 Diagrama de interrelación entre macroprocesos de la Facultad – Procesos de misional 9.4.3 Diagrama de interrelación entre macroprocesos de la Facultad – Procesos de soporte PS. 01_F02 Gestión de servicios de apoyo a los procesos misionales 9.5 Aprobación y difusión de los documentos generados La documentación de los procesos es aprobada por los respectivos responsables de cada proceso, previa conformidad del jefe de la Unidad de Planificación, Presupuesto y Racionalización. La conformidad se da en acta de validación
+
+RESPONSABLE DEL
+NOMBRE DEL PROCESO: 01 PE.01_F02 Planeamiento; TIPO DE PROCESO: Estratégico Jefe de la Unidad de Planificación, Presupuesto y Racionalización.
+NOMBRE DEL PROCESO: 02 PE.02_F02 Gestión de la calidad y mejora continua; TIPO DE PROCESO: Estratégico Jefe de la Oficina de Calidad Académica y Acreditación.
+NOMBRE DEL PROCESO: 03 PE.03_F02 Relaciones nacionales e internacionales; TIPO DE PROCESO: Estratégico Vicedecano Académico.
+NOMBRE DEL PROCESO: 04 PM.01_F02 Formación académica integral; TIPO DE PROCESO: Misional Director de Escuela Profesional.
+NOMBRE DEL PROCESO: 05 PM.02_F02 Gestión de investigación; TIPO DE PROCESO: Misional Vicedecano de Investigación y Posgrado.
+NOMBRE DEL PROCESO: 06 PM.03_F02 Vinculación con la sociedad; TIPO DE PROCESO: Misional Director del Centro de Responsabilidad Social y Extensión Universitaria.
+NOMBRE DEL PROCESO: 07 PS.01_F02 Gestión de servicios de apoyo a los procesos misionales; TIPO DE PROCESO: Soporte Vicedecano Académico.
+NOMBRE DEL PROCESO: 08 PS.02_F02 Gestión de servicios de apoyo y administrativo; TIPO DE PROCESO: Soporte Director Administrativo.
+
+Los documentos aprobados deben ser difundidos mediante comunicaciones al personal de la Facultad, y de ser el caso, a los grupos de interés. Las comunicaciones podrán ser por medios escritos, murales, correos electrónicos, portales web, sensibilizaciones, charlas, talleres, capacitaciones, entre otros.
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+UNIDAD DE PLANIFICACIÓN, PRESUPUESTO Y RACIONALIZACIÓN
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO
+ESTRATÉGICO NIVEL 0 DENOMINADO “PE.01_ F02 “PLANEAMIENTO”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+La Unidad de Planificación, Presupuesto y Racionalización valida el proceso Nivel 0:
+“PE.01_F02 Planeamiento”, formulado en los siguientes documentos:
+
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0
+
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PE.01_F02 Planeamiento (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PE.01_F02 Planeamiento (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PE.01_F02 Planeamiento.
+
+Unidad Orgánica- responsable del proceso: Unidad de Planificación, Presupuesto y Racionalización; Cargo: Jefe de la Unidad de Planificación, Presupuesto y Racionalización; Apellidos y nombres: Huamán Gil, Edward José.
+
+CPC. Edward José Huamán Gil Jefe de la Unidad de Planificación, Presupuesto y Racionalización Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+OFICINA DE CALIDAD ACADÉMICA Y ACREDITACIÓN
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO
+ESTRATÉGICO NIVEL 0 DENOMINADO “PE.02_ F02 GESTIÓN DE CALIDAD Y
+MEJORA CONTINUA”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+La Oficina de Calidad Académica y Acreditación valida el proceso Nivel 0: “PE.02_F02 Gestión de la calidad y mejora continua”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PE.02_F02 Gestión de la calidad y mejora continua (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PE.02_F02 Gestión de la calidad y mejora continua (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PE.02_F02 Gestión de la calidad y mejora continua.
+
+Unidad Orgánica- responsable del proceso: Oficina de Calidad Académica y Acreditación; Cargo: Jefe de la Oficina de Calidad Académica y Acreditación; Apellidos y nombres: Cueto Chuman, Pedro Gustavo.
+
+Dr. Pedro Gustavo Cueto Chuman Jefe de la Oficina de Calidad Académica y Acreditación Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+VICEDECANATO ACADÉMICO
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO
+ESTRATÉGICO NIVEL 0 DENOMINADO “PE.03_ F02 “RELACIONES
+NACIONALES E INTERNACIONALES”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+El Vicedecano Académico valida el proceso Nivel 0: “PE.03_F02 Relaciones nacionales e internacionales”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PE.03_F02 Relaciones nacionales e internacionales (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PE.03_F02 Relaciones nacionales e internacionales (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PE.03_F02 Relaciones nacionales e internacionales.
+
+Unidad Orgánica- responsable del proceso: Vicedecanato Académico; Cargo: Vicedecano Académico; Apellidos y nombres: Mallqui Quijano, William Gaudencio.
+
+Dr. William Gaudencio Mallqui Quijano Vicedecano Académico Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+VICEDECANATO ACADÉMICO
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO MISIONAL
+NIVEL 0 DENOMINADO “PM.01_ F02 “FORMACIÓN ACADÉMICA INTEGRAL”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+El Vicedecano Académico valida el proceso Nivel 0: “PM.01_F02 Formación académica integral”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PM.01_F02 Formación académica integral (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PM.01_F02 Formación académica integral (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PM.01_F02 Formación académica integral.
+
+Unidad Orgánica- Responsable del proceso: Vicedecanato Académico; Cargo: Vicedecano Académico; Apellidos y nombres: Mallqui Quijano, William Gaudencio.
+
+Dr. William Gaudencio Mallqui Quijano Vicedecano Académico Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+VICEDECANATO DE INVESTIGACIÓN Y POSGRADO
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO MISIONAL
+NIVEL 0 DENOMINADO “PM.02_ F02 “GESTIÓN DE INVESTIGACIÓN”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+El Vicedecano de Investigación y Posgrado valida el proceso Nivel 0: “PM.02_F02 Gestión de investigación”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PM.02_F02 Gestión de investigación (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PM.02_F02 Gestión de investigación (Incluye:
+Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PM.02_F02 Gestión de investigación.
+
+Unidad Orgánica- Responsable del proceso: Vicedecanato de Investigación y Posgrado; Cargo: Vicedecano de Investigación y Posgrado; Apellidos y nombres: Gonzales Espinoza, Chedorlaomen Rubén.
+
+Dr. Chedorlaomen Rubén Gonzales Espinoza Vicedecano de Investigación y Posgrado Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+CENTRO DE RESPONSABILIDAD SOCIAL Y EXTENSIÓN UNIVERSITARIA
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO MISIONAL
+NIVEL 0 DENOMINADO “PM.03_ F02 “VINCULACIÓN CON LA SOCIEDAD”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+El Director del Centro de Responsabilidad Social y Extensión Universitaria valida el proceso Nivel 0: “PM.03_F02 Vinculación con la sociedad”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PM.03_F02 Vinculación con la sociedad (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PM.03_F02 Vinculación con la sociedad (Incluye:
+Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PM.03_F02 Vinculación con la sociedad.
+
+Unidad Orgánica- Responsable del proceso: Centro de Responsabilidad Social y Extensión Universitaria; Cargo: Director del CERSEU; Apellidos y nombres: Cueto Chuman, Pedro Gustavo.
+
+Dr. Pedro Gustavo Cueto Chuman Director ( e ) del Centro de Responsabilidad Social y Extensión Universitaria Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+VICEDECANATO ACADÉMICO
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO SOPORTE
+NIVEL 0 DENOMINADO “PS.01_F02 “GESTIÓN DE SERVICIOS DE APOYO A LOS
+PROCESOS MISIONALES”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+El Vicedecano Académico valida el proceso Nivel 0: “PS.01_F02 Gestión de servicios de apoyo a los procesos misionales”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PS.01_F02 Gestión de servicios de apoyo a los procesos misionales (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PS.01_F02 Gestión de servicios de apoyo a los procesos misionales (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PS.01_F02 Gestión de servicios de apoyo a los procesos misionales.
+
+Unidad Orgánica- Responsable del proceso: Vicedecanato Académico; Cargo: Vicedecano Académico; Apellidos y nombres: Mallqui Quijano, William Gaudencio.
+
+Dr. William Gaudencio Mallqui Quijano Vicedecano Académico Digital la UNMSM Gestión
+
+UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS
+Universidad del Perú, DECANA DE AMÉRICA
+
+FACULTAD DE DERECHO Y CIENCIA POLITICA
+DIRECCIÓN ADMINISTRATIVA
+
+ACTA DE VALIDACIÓN A NIVEL DE RESPONSABLE DEL PROCESO SOPORTE
+NIVEL 0 DENOMINADO “PS.02_F02 “GESTIÓN DE SERVICIOS DE APOYO
+ADMINISTRATIVO”
+
+En cumplimiento a la Resolución Rectoral N.º 13692-2023-R/UNMSM, que da por iniciada la implementación de la gestión por procesos en la Universidad Nacional Mayor de San Marcos y a la Resolución Rectoral N.º 4806-2024-R/UNMSM que aprueba la Directiva para la elaboración del Manual de Gestión por Procesos en las Facultades; la Comisión de Gestión por Procesos de la Facultad de Derecho y Ciencia Política, aprobada con la Resolución Decanal N.º 000872-2024-D-FDCP/UNMSM y actualizada mediante Resolución de Decanato N.º 00194-2025-D-FDCP/UNMSM, llevó a cabo diversas reuniones, en las cuales fueron adecuadas las propuestas del contenido del presente documento.
+
+Acuerdos:
+La Directora Administrativa valida el proceso Nivel 0: “PS.02_F02 Gestión de servicios de apoyo administrativo”, formulado en los siguientes documentos:
+• Mapa de Procesos de la Facultad de Derecho y Ciencia Política, Nivel 0.
+• Ficha(s) de Indicador de desempeño del proceso Nivel 0: PS.02_F02 Gestión de servicios de apoyo administrativo (Incluye: Proceso, objetivo, indicador, finalidad del indicador, fórmula, Unidad de medida, frecuencia, Oportunidad de medida, año, línea base, logros esperados, meta, fuente de datos y responsable).
+• Ficha Técnica del Proceso Nivel 0: PS.02_F02 Gestión de servicios de apoyo administrativo (Incluye: Nombre del proceso, tipo de proceso, responsable del proceso, objetivo del proceso e indicador de desempeño, producto, persona que recibe el producto, elementos de entrada, controles, recursos humanos, instalaciones, sistemas informáticos y equipos).
+• Inventario de procesos Nivel 1: PS.02_F02 Gestión de servicios de apoyo administrativo.
+
+Unidad Orgánica- Responsable del proceso: Dirección Administrativa; Cargo: Directora Administrativa; Apellidos y nombres: Ccahuay Garriazo, Diana Judyt.
+
+Lic. Diana Judyt Ccahuay Garriazo Directora Administrativa Digital la UNMSM Gestión
+
+X. MAPA DE PROCESOS DE LA FACULTAD
+
+El Mapa de Procesos de la FDCP representa gráficamente la clasificación de los procesos estratégicos, misionales y de soporte nivel 0, el cual plasma una visión bajo el enfoque sistémico, permitiendo la actualización o desarrollo de los procedimientos que se desarrollan en la Facultad.
+
+10.1 Despliegue de los procesos El Mapa de Procesos se irá desplegando progresivamente, en niveles más detallados, denominando niveles 1, 2, 3, entre otros hasta llegar a los procedimientos.
+En ese sentido, se ha desarrollado el inventario de procesos a nivel 1, previa validación con los responsables del proceso, teniéndose como resultado un total de ocho (08) procesos a nivel 0 y veinte y nueve (29) procesos a nivel 1, detallándose a continuación:
+
+Procesos estratégicos: Se consideran tres (03) procesos a nivel 0:
+
+- Planeamiento, se identificaron tres (03) procesos a nivel 1:
+✓ Elaboración y evaluación de documentos de planeamiento ✓ Organización y gestión institucional ✓ Gestión presupuestal
+
+- Gestión de la calidad y mejora continua, se identificaron tres (03) procesos a nivel 1:
+✓ Gestión de la cultura de la calidad ✓ Aseguramiento de la calidad ✓ Gestión de la mejora Continua
+
+- Relaciones nacionales e interinstitucionales, se identificó dos (02) procesos a nivel 1:
+✓ Gestión de convenios ✓ Gestión de prácticas-pre Procesos misionales: Se consideran tres (03) procesos a nivel 0:
+
+- Formación académica integral, se identificaron cinco (05) procesos a nivel 1:
+✓ Gestión curricular ✓ Gestión y desarrollo docente ✓ Enseñanza y aprendizaje ✓ Seguimiento al desempeño del estudiante ✓ Seguimiento al egresado
+
+- Gestión de investigación, se identificaron dos (02) procesos a nivel 1:
+✓ Coordinación y organización de actividades que promueven la investigación ✓ Promoción de la publicación de la investigación
+
+- Vinculación con la sociedad, se identificaron cuatro (04) procesos a nivel 1:
+✓ Gestión de la extensión universitaria ✓ Gestión de la proyección social ✓ Gestión de la extensión cultural ✓ Gestión de la difusión universitaria Procesos de soporte: Se consideran dos (02) procesos a nivel 0:
+
+- Gestión de servicios de apoyo a los procesos misionales, se identificaron cuatro (04) procesos a nivel 1:
+✓ Gestión de admisión estudiantil ✓ Gestión de registros, grados y documentación académica ✓ Gestión de bienestar ✓ Gestión de biblioteca
+
+- Gestión de servicios de apoyo administrativo, se identificaron seis (06) procesos a nivel 1:
+✓ Gestión económica financiera ✓ Gestión del talento humano ✓ Gestión de logística ✓ Gestión de infraestructura, instalaciones y equipamiento ✓ Gestión de tecnologías, sistemas de información y comunicación ✓ Gestión documental 10.2 Codificación de los procesos
+
+PROCESO DE: FACULTAD A NIVEL 0; PROCESO DE: FACULTAD A NIVEL 1.
+PROCESO DE: NIVEL 0 NIVEL 1.
+PROCESO DE: PE.01 PE.01_F02 PE.01.01; PROCESO DE: PE.01.01_F02.
+PROCESO DE: PE.01.02; PROCESO DE: PE.01.02_F02.
+PROCESO DE: PE.01.03; PROCESO DE: PE.01.03_F02.
+PROCESO DE: PE.02 PE.02_F02 PE.02.01; PROCESO DE: PE.02.01_F02.
+PROCESO DE: PE.02.02; PROCESO DE: PE.02.02_F02.
+PROCESO DE: PE.02.03; PROCESO DE: PE.02.03_F02.
+PROCESO DE: PE.03 PE.03_F02 PE.03.01; PROCESO DE: PE.03.01_F02.
+PROCESO DE: PE.03.02; PROCESO DE: PE.03.02_F02.
+PROCESO DE: PM.01 PM.01_F02 PM.01.01; PROCESO DE: PM.01.01_F02.
+PROCESO DE: PM.01.02; PROCESO DE: PM.01.02_F02.
+PROCESO DE: PM.01.03; PROCESO DE: PM.01.03_F02.
+PROCESO DE: PM.01.04; PROCESO DE: PM.01.04_F02.
+PROCESO DE: PM.01.05; PROCESO DE: PM.01.05_F02.
+PROCESO DE: PM.02 PM.02_F02 PM.02.01; PROCESO DE: PM.02.01_F02.
+PROCESO DE: PM.02.02; PROCESO DE: PM.02.02_F02.
+PROCESO DE: PM.03 PM.03_F02 PM.03.01; PROCESO DE: PM.03.01_F02.
+PROCESO DE: PM.03.02; PROCESO DE: PM.03.02_F02.
+PROCESO DE: PM.03.03; PROCESO DE: PM.03.03_F02.
+PROCESO DE: PM.03.04; PROCESO DE: PM.03.04_F02.
+PROCESO DE: PS.01 PS.01_F02 PS.01.01; PROCESO DE: PS.01.01_F02.
+PROCESO DE: PS.01.02; PROCESO DE: PS.01.02_F02.
+PROCESO DE: PS.01.03; PROCESO DE: PS.01.03_F02.
+PROCESO DE: PS.01.04; PROCESO DE: PS.01.04_F02.
+PROCESO DE: PS.02 PS.02_F02 PS.02.01; PROCESO DE: PS.02.01_F02.
+PROCESO DE: PS.02.02; PROCESO DE: PS.02.02_F02.
+PROCESO DE: PS.02.03; PROCESO DE: PS.02.03_F02.
+PROCESO DE: PS.02.04; PROCESO DE: PS.02.04_F02.
+PROCESO DE: PS.02.05; PROCESO DE: PS.02.05_F02.
+PROCESO DE: PS.02.06; PROCESO DE: PS.02.06_F02.
+
+10.3 Inventario de procesos
+
+CLASIFICACIÓN: DE PROCESOS; N°: CÓDIGO; PROCESOS DE: NIVEL 0.
+CLASIFICACIÓN: ESTRATÉGICOS; N°: PE.01_F02; PROCESOS DE: Planeamiento; N° CÓDIGO: PE.01.01_F02; PROCESOS DE NIVEL 1: Elaboración y evaluación de documentos de planeamiento.
+CLASIFICACIÓN: ESTRATÉGICOS; N° CÓDIGO: PE.01.02_F02; PROCESOS DE NIVEL 1: Organización y gestión institucional.
+CLASIFICACIÓN: ESTRATÉGICOS; N° CÓDIGO: PE.01.03_F02; PROCESOS DE NIVEL 1: Gestión presupuestal.
+
+PE.02.01_F02: PE.02.02_F02; Gestión de la cultura de la calidad: Aseguramiento de la calidad.
+PE.02.01_F02: PE.02.03_F02; Gestión de la cultura de la calidad: Gestión de la mejora continua.
+PE.02_F02: PE.03_F02; Gestión de la Calidad y mejora continua: Relaciones nacionales e interinstitucionales; PE.02.01_F02: PE.03.01_F02; Gestión de la cultura de la calidad: Gestión de convenios.
+PE.02_F02: PE.03_F02; PE.02.01_F02: PE.03.02_F02; Gestión de la cultura de la calidad: Gestión de prácticas-pre.
+PE.02_F02: MISIONALES PM.01_F02; Gestión de la Calidad y mejora continua: Formación académica integral; PE.02.01_F02: PM.01.01_F02; Gestión de la cultura de la calidad: Gestión curricular.
+PE.02_F02: MISIONALES PM.01_F02; PE.02.01_F02: PM.01.02_F02; Gestión de la cultura de la calidad: Gestión y desarrollo docente.
+PE.02_F02: MISIONALES PM.01_F02; PE.02.01_F02: PM.01.03_F02; Gestión de la cultura de la calidad: Enseñanza y aprendizaje.
+PE.02_F02: MISIONALES PM.01_F02; PE.02.01_F02: PM.01.04_F02; Gestión de la cultura de la calidad: Seguimiento al desempeño del estudiante.
+PE.02_F02: MISIONALES PM.01_F02; PE.02.01_F02: PM.01.05_F02; Gestión de la cultura de la calidad: Seguimiento al egresado.
+PE.02_F02: PM.02_F02; Gestión de la Calidad y mejora continua: Gestión de investigación; PE.02.01_F02: PM.02.01_F02; Gestión de la cultura de la calidad: Coordinación y organización de actividades que promueven la investigación.
+PE.02_F02: PM.02_F02; PE.02.01_F02: PM.02.02_F02; Gestión de la cultura de la calidad: Promoción de la publicación de la investigación.
+PE.02_F02: PM.03_F02; Gestión de la Calidad y mejora continua: Vinculación con la sociedad; PE.02.01_F02: PM.03.01_F02; Gestión de la cultura de la calidad: Gestión de la extensión universitaria.
+PE.02_F02: PM.03_F02; PE.02.01_F02: PM.03.02_F02; Gestión de la cultura de la calidad: Gestión de la proyección social.
+PE.02_F02: PM.03_F02; PE.02.01_F02: PM.03.03_F02; Gestión de la cultura de la calidad: Gestión de la extensión cultural.
+PE.02_F02: PM.03_F02; PE.02.01_F02: PM.03.04_F02; Gestión de la cultura de la calidad: Gestión de la difusión universitaria.
+PE.02_F02: SOPORTE PS.01_F02; Gestión de la Calidad y mejora continua: Gestión de servicios de apoyo a los procesos misionales; PE.02.01_F02: PS.01.01_F02; Gestión de la cultura de la calidad: Gestión de admisión estudiantil.
+PE.02_F02: SOPORTE PS.01_F02; PE.02.01_F02: PS.01.02_F02; Gestión de la cultura de la calidad: Gestión de registros, grados y documentación académica.
+PE.02_F02: SOPORTE PS.01_F02; PE.02.01_F02: PS.01.03_F02; Gestión de la cultura de la calidad: Gestión de bienestar.
+PE.02_F02: SOPORTE PS.01_F02; PE.02.01_F02: PS.01.04_F02; Gestión de la cultura de la calidad: Gestión de biblioteca.
+PE.02_F02: PS.02_F02; Gestión de la Calidad y mejora continua: Gestión de servicios de apoyo administrativo; PE.02.01_F02: PS.02.01_F02; Gestión de la cultura de la calidad: Gestión económica financiera.
+PE.02_F02: PS.02_F02; PE.02.01_F02: PS.02.02_F02; Gestión de la cultura de la calidad: Gestión del talento humano.
+PE.02_F02: PS.02_F02; PE.02.01_F02: PS.02.03_F02; Gestión de la cultura de la calidad: Gestión de logística.
+PE.02_F02: PS.02_F02; PE.02.01_F02: PS.02.04_F02; Gestión de la cultura de la calidad: Gestión de infraestructura, instalaciones y equipamiento.
+PE.02_F02: PS.02_F02; PE.02.01_F02: PS.02.05_F02; Gestión de la cultura de la calidad: Gestión de tecnologías, sistemas de información y comunicación.
+PE.02_F02: PS.02_F02; PE.02.01_F02: PS.02.06_F02; Gestión de la cultura de la calidad: Gestión documental.
+
+XI. APROBACIÓN Y ACTUALIZACIÓN DE LOS DOCUMENTOS
+GENERADOS
+
+El presente documento de gestión es aprobado por Resolución Rectoral.
+
+Su actualización se efectúa a solicitud de la Oficina General de Planificación o de los dueños de procesos y cuando una disposición legal o estatutaria establezca nuevos procesos institucionales
+
+XII. VIGENCIA
+
+El presente documento de gestión entra en vigencia a partir del día siguiente a su aprobación mediante Resolución Rectoral
+
+XIII. ANEXOS
+
+Anexo 1: Relación de macroproceso - producto
+
+N°: 01; CÓDIGO: PE.01_F02; NOMBRE DEL PROCESO: Planeamiento; PRODUCTO(S) DEL PROCESO: • Documentos de planeamiento. • Documentos normativos de organización y de gestión • Presupuesto.
+N°: 02; CÓDIGO: PE.02_F02; NOMBRE DEL PROCESO: Relaciones nacionales e internacionales; PRODUCTO(S) DEL PROCESO: • Convenios específicos • Convenios de prácticas pre- profesionales y profesionales.
+N°: 03; CÓDIGO: PE.03_F02; NOMBRE DEL PROCESO: Gestión de calidad y mejora continua; PRODUCTO(S) DEL PROCESO: • Documentos de cultura de calidad • Documentos de aseguramiento de calidad • Documentos de mejora continua • Autoevaluación • Acreditaciones • Certificaciones.
+N°: 04; CÓDIGO: PM.01_F02; NOMBRE DEL PROCESO: Formación académica integral; PRODUCTO(S) DEL PROCESO: • Programa curricular y sílabos • Servicio de enseñanza • Evaluación de aprendizaje • Informe de seguimiento al desempeño del estudiante • Egresados, graduados y/o titulados • Informe de seguimiento de egresados y de graduados.
+
+PRODUCTO(S) DEL PROCESO: MANUAL DE GESTIÓN POR PROCESOS Código: MAGPROF-01.
+PRODUCTO(S) DEL PROCESO: Versión: 1.0.
+PRODUCTO(S) DEL PROCESO: FDCP Página: 68 de 69.
+
+05: 06; PM.02_F02: PM.03_F02; Gestión de investigación: Vinculación con la sociedad; • Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: • Actividades de proyección social • Actividades de extensión universitaria • Actividades de difusión • Actividades de extensión cultural.
+05: 07; PM.02_F02: PS.01_F02; Gestión de investigación: Gestión de servicios de apoyo a los procesos misionales; • Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: • Vacantes e ingresantes • Reportes de matriculados • Diplomas de graduados y titulados. • Informe de evaluación social • Asesoría, orientación relacionados a salud física, psicológica, psicopedagógica. • Circulación de material bibliográfico.
+05: 08; PM.02_F02: PS.01_F02; Gestión de investigación: Gestión de servicios de apoyo administrativo; • Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: • Acta de conciliación de ejecución ingresos • Acta de conciliación de ejecución egresos • Personal competente • Bienes y servicios adquiridos • Mantenimiento de instalación, infraestructura y equipos • Reposición de equipos y mobiliarios • Publicación de eventos o información.
+
+• Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: MANUAL DE GESTIÓN POR PROCESOS Código: MAGPROF-01.
+• Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: Versión: 1.0.
+• Asesoría en procedimientos y trámites en materia de investigación • Capacitaciones y talleres en materia de investigación • Artículos, libros o capítulos de libro, trabajo de investigación o tesis. • Publicación de artículos en la revista “Lucerna Iuris Et Investigatio” • Publicación de tesis en Cybertesis • Reporte de seguimiento de producción de investigación y publicación: FDCP Página: 69 de 69.
+
+.
+Anexo 02: Mapa de Procesos

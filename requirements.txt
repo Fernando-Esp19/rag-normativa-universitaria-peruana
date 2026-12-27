@@ -1,0 +1,7 @@
+openai
+pdfplumber==0.11.11
+tiktoken==0.14.0
+numpy
+pandas
+scipy
+openpyxl
