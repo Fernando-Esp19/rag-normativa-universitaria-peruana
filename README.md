@@ -83,4 +83,6 @@ Los scripts y los borradores de las preguntas se elaboraron con asistencia de Cl
 
 ## Licencia y fuentes
 
-Licencia por definir. Los reglamentos, manuales y calendarios pertenecen a las universidades que los publican; aquí se reproduce su texto con fines de investigación. Para cualquier trámite, consulte siempre la versión oficial.
+- **Código** (`preprocesamiento/` y `experimento/`): licencia MIT, en [LICENSE](LICENSE).
+- **Datos, tablas y figuras propios:** CC BY 4.0, en [LICENSE-DATOS.md](LICENSE-DATOS.md).
+- **Textos de los reglamentos, manuales y calendarios:** proceden de las universidades que los publican y no están cubiertos por estas licencias. Se reproducen con fines de investigación. Para cualquier trámite, consulte siempre la versión oficial.
